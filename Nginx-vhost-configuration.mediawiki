@@ -1,0 +1,2 @@
+nginx example of vhost configuration:
+
