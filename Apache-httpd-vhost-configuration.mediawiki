@@ -1,7 +1,7 @@
 example of apache httpd vhost configuration.
 proxying requests to node.js, skipping static content proxying
 
-`
+<pre>
 <VirtualHost *:80>
         ServerName m.yourdomain.org
         <Proxy http://localhost:3000*>
@@ -26,4 +26,4 @@ proxying requests to node.js, skipping static content proxying
         LogLevel warn
         CustomLog ${APACHE_LOG_DIR}/m.yourdomain_access.log combined
 </VirtualHost>
-`
+</pre>
