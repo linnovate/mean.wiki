@@ -1,6 +1,10 @@
 example of apache httpd vhost configuration.
 proxying requests to node.js, skipping static content proxying
 
+you need to enable mod_proxy and mod_proxy_http in apache
+(in ubuntu run: sudo a2enmod proxy proxy_http)
+
+
 <pre>
 ProxyRequests Off
 <VirtualHost *:80>
@@ -28,3 +32,13 @@ ProxyRequests Off
         CustomLog ${APACHE_LOG_DIR}/m.yourdomain_access.log combined
 </VirtualHost>
 </pre>
+
+can also replace the Proxy directives with something like:
+
+<pre>
+RewriteEngine on
+RewriteCond %{REQUEST_URI} !^/(lib|js|img|css|views|robots\.txt|humans\.txt) [NC]
+RewriteRule ^(.*)$ http://localhost:8001$1 [L,P,QSA]
+</pre>
+
+need to enable apache rewrite module for this to work (on ubuntu: sudo a2enmod rewrite)
