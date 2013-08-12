@@ -38,7 +38,7 @@ can also replace the Proxy directives with something like:
 <pre>
 RewriteEngine on
 RewriteCond %{REQUEST_URI} !^/(lib|js|img|css|views|robots\.txt|humans\.txt) [NC]
-RewriteRule ^(.*)$ http://localhost:8001$1 [L,P,QSA]
+RewriteRule ^(.*)$ http://localhost:3000$1 [L,P,QSA]
 </pre>
 
 need to enable apache rewrite module for this to work (on ubuntu: sudo a2enmod rewrite)
