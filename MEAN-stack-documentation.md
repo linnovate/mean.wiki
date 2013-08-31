@@ -1,3 +1,3 @@
-[[MEAN Development]]
-[[Hosting MEAN]]
+* [[MEAN Development]]
+* [[Hosting MEAN]]
 
