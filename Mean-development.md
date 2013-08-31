@@ -10,7 +10,7 @@ app/models - db
 ***
 
 **public/  Client side code (angular)**
-* public/js - client side logic
+* **public/js** - client side logic
 * public/js/services - Angular services are use to typicall communicate with remote rest apis and other services. 
 * public/js/controllers - [Thinkster explanation about angular controllers](http://www.thinkster.io/pick/51d269941d7225e2e7000001/angularjs-controllers)
 * public/css - clients side looks
