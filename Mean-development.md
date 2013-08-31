@@ -2,7 +2,6 @@
 
 **app/     Server side code (node)**
 ```
-
 app/controllers - server side logic
 app/views - server side views (You probably don't need to put anything else if your starting)
 app/models - db
