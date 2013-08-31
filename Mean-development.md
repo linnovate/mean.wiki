@@ -1,5 +1,11 @@
 ### Directory Structure (What goes where)
 
+**config/
+* **config/config.js - Put your conf settings here - db connection strings, appid etc..**
+* **config/routes.js - Server side endpoints**
+* **config/express.js - Express stuff (no need to touch this)**
+* **config/express.js - Express stuff (no need to touch this)**
+
 **app/     Server side code (node)**
 
 * **app/controllers** - server side logic
