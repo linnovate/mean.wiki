@@ -1,2 +1,2 @@
-## [[Directory Structure]]
-## [[How to add a new page]]
+### [[Directory Structure]]
+### [[How to add a new page]]
