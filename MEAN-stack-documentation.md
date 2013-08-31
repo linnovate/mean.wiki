@@ -1,5 +1,2 @@
-
-[[Apache httpd vhost configuration]]
-
-[[nginx vhost configuration]]
+[[Hosting MEAN]]
 
