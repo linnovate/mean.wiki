@@ -6,7 +6,8 @@ app/controllers - server side logic
 app/views - server side views (You probably don't need to put anything else if your starting)
 app/models - db
 ```
-**public/  Client side code (angular)**
+
+** **public/  Client side code (angular)**
 *** **public/js** - client side logic
 **** **public/js/services** - Angular services are use to typicall communicate with remote rest apis and other services. 
 **** **public/js/controllers** - [Thinkster explanation about angular controllers](http://www.thinkster.io/pick/51d269941d7225e2e7000001/angularjs-controllers)
