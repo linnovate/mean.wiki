@@ -2,6 +2,7 @@
 * http://100perecentjs.com
 * Second
 ### Learning Angular
-* [[http://thinkster.io| Thinkster.io]]
-* second
-### LEarning Node
+* [[Thinkster.io|http://thinkster.io]]
+* [[EggHead.io|http://egghead.io/]]
+### Learning Node
+* http://www.codeschool.com/courses/real-time-web-with-nodejs
