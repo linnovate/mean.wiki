@@ -7,4 +7,4 @@
 * [[EggHead.io|http://egghead.io/]]
 
 ### Learning Node
-* http://www.codeschool.com/courses/real-time-web-with-nodejs
+* [[http://www.codeschool.com/courses/real-time-web-with-nodejs| Node.js codeschool]]
