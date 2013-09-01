@@ -1,5 +1,5 @@
 ### Articles about MEAN
-#### http://100perecentjs.com
+* http://100perecentjs.com
 ### Learning Angular
-#### Thinkster.io
+* [[http://thinkster.io| Thinkster.io]]
 ### LEarning Node
