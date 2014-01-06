@@ -7,4 +7,6 @@ Either you havn't run npm install or it in turn did not trigger bower install
 **3. "I run grunt as documented but get a command line not found"**<br/>
 Install grunt-cli globally - `npm install grunt-cli -g`
 ***
-
+**4. "I get Error: EMFILE, too many open files” in npm install."**<br/>
+See http://otaqui.com/blog/1618/how-to-fix-error-emfile-too-many-open-files-from-yeoman-and-npm/
+***
