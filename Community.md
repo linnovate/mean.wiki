@@ -1,5 +1,6 @@
 # Community reources
 
-1. Upcoming Blog
+1. Blog
 2. IRC
-3. FAQ
+- #mean.io at freenode.net
+3. [FAQ](faq)
