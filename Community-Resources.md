@@ -1,4 +1,3 @@
-# Community reources
 
 1. Blog - Coming soon
 ***
