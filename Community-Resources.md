@@ -3,7 +3,7 @@
 ***
 
 2. IRC
-- #mean.io at freenode.net
+Channel #mean.io at freenode.net
 
 ***
 
