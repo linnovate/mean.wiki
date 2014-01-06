@@ -1,12 +1,12 @@
-1. Blog - Coming soon
+Blog - Coming soon
 
 ***
 
-2. IRC
+IRC
 Channel #mean.io at freenode.net
 
 ***
 
-3. [FAQ](faq)
+[FAQ](faq)
 
 ***
