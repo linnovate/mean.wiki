@@ -1,6 +1,7 @@
 **1. "Error: failed to connect to [localhost:27017]"**<br/>
-Mongo isn't running, please run it before you run grunt...
-Consider MongoDB a program that needs to be running before you can run grunt on your MEAN project.
+Mongo isn't running, please run it before you run grunt...<br/>
+Consider MongoDB a program that needs to be running before you can run grunt on your MEAN project.<br/>
+
 Follow these instructions here for mongodb installation:
 http://docs.mongodb.org/manual/tutorial/install-mongodb-on-os-x/
 
@@ -13,6 +14,8 @@ Once mongod is running in your terminal window, open a different terminal window
 There you can run a grunt command and avoid the dreaded warning: [nodemon] app crashed - waiting for file changes before starting...
 
 At that point, you can navigate to http://localhost:3000
+
+[Mcferren](https://github.com/mcferren) thanks for the [explenation](https://github.com/linnovate/mean/issues/100#issuecomment-31691289)
 ***
 **2. "I run grunt but see a white screen with nothing in it"**<br/>
 Either you havn't run npm install or it in turn did not trigger bower install
