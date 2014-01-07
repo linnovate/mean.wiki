@@ -2,14 +2,11 @@
 
 **MongDB isn't running**, please run it before you run grunt...<br/>
 Consider MongoDB a program that needs to be running before you can run grunt on your MEAN project.<br/>
-
-Follow these instructions here for mongodb installation:
+Follow these instructions here for mongodb installation:<br/>
 http://docs.mongodb.org/manual/tutorial/install-mongodb-on-os-x/
+Manual Installation is the only manner I could get things working</br>
 
-Manual Installation is the only manner I could get things working
-
-I also needed to be in /usr/local/bin before I could fire mongod
-
+I also needed to be in /usr/local/bin before I could fire mongod</br>
 Once mongod is running in your terminal window, open a different terminal window and cd to the directory where your MEAN project is located.
 
 There you can run a grunt command and avoid the dreaded warning: [nodemon] app crashed - waiting for file changes before starting...
