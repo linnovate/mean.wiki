@@ -1,6 +1,6 @@
 **1. "Error: failed to connect to [localhost:27017]"**
 
-Mongo isn't running, please run it before you run grunt...<br/>
+**MongDB isn't running**, please run it before you run grunt...<br/>
 Consider MongoDB a program that needs to be running before you can run grunt on your MEAN project.<br/>
 
 Follow these instructions here for mongodb installation:
