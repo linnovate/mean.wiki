@@ -9,7 +9,7 @@ A2: type "npm install -g bower" then "bower install"
 
 Q3: Still getting errors?
 
-A3: Try install on these modules, not update
-npm install -g bower
-npm install -g grunt
-npm install -g grunt-cli
+A3: Try install on these modules, not update:
+* npm install -g bower
+* npm install -g grunt
+* npm install -g grunt-cli
