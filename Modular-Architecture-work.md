@@ -1,3 +1,3 @@
-1. Checkout the modules branch
-1. Checkout a simpler example
-1. Checkout a slightly more advanced example
+1. Clone the [modules branch](https://github.com/linnovate/mean/tree/modules)
+1. Clone a simpler example - [mean-404](https://github.com/linnovate/mean-404)
+1. Clone a slightly more advanced example - mean-edit
