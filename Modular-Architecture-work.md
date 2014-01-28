@@ -6,11 +6,11 @@ It will create a custom 404 page. We should have the real 404 module finished wi
 
 Please note code changes will be constantly pushed over the next few days. Pull often and feel free to get involved.
 
-Other commands from the cli (all to be run from root of the application
+*Other commands from the cli (all to be run from root of the application
 
-1.`mean list` shows all current enabled modules
-2. `mean install <module-name> `installs module
-3. `mean uninstall <module name>`
-4. `mean rebuild` rebuilds module structure and compiles the js
+1. `mean list` shows all current enabled modules
+1. `mean install <module-name> `installs module
+1. `mean uninstall <module name>`
+1. `mean rebuild` rebuilds module structure and compiles the js
 
 Explanations of the module functionality coming soon... 
