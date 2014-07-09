@@ -23,7 +23,9 @@ Install grunt-cli globally - `npm install grunt-cli -g`
 ***
 **4. "I get Error: EMFILE, too many open files” in npm install."**<br/>
 See http://otaqui.com/blog/1618/how-to-fix-error-emfile-too-many-open-files-from-yeoman-and-npm/<br>
-or - set your ulimit higher if your using a mac
+or - set your ulimit higher if using a Mac
 `ulimit -n 1024`
-
+***
+**5. "Even after installing git, I still get 'Prerequisite not installed : git' error when I try `mean init`."<br/>
+Does `git -v` work from the command line? If not, you probably need to add the `git` executable to your PATH.
 ***
