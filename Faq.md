@@ -26,6 +26,6 @@ See http://otaqui.com/blog/1618/how-to-fix-error-emfile-too-many-open-files-from
 or - set your ulimit higher if using a Mac
 `ulimit -n 1024`
 ***
-**5. "Even after installing git, I still get 'Prerequisite not installed : git' error when I try `mean init`."<br/>
+**5. "Even after installing git, I still get 'Prerequisite not installed : git' error when I try `mean init`."**<br/>
 Does `git -v` work from the command line? If not, you probably need to add the `git` executable to your PATH.
 ***
