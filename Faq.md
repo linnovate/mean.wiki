@@ -29,3 +29,21 @@ or - set your ulimit higher if using a Mac
 **5. "Even after installing git, I still get 'Prerequisite not installed : git' error when I try `mean init`."**<br/>
 Does `git -v` work from the command line? If not, you probably need to add the `git` executable to your PATH.
 ***
+**6. "I get the following issue when opening my mean app in a browser. MongoDB seems to be running fine, and the grunt command works fine."**
+```
+[nodemon] starting node --debug server.js
+debugger listening on port 5858
+Mean app started on port 3000 (development)
+GET / 200 28.054 ms - -
+
+events.js:72
+throw er; // Unhandled 'error' event
+^
+Error: ENOENT, open '../myApp/bower_components/bootstrap/dist/css/bootstrap.css'
+```
+`bootstrap.css` is installed as part of bootstrap by `bower`, which is automatically run as a postinstall script after `npm install`. Sometimes, if there are errors during the npm install, or permissions problems for bower, this process does not complete.
+
+Please try `node node_modules/bower/bin/bower install` from your project root. Or if you already have bower installed globally, you just run `bower install`. This should either install the missing file(s), or help lead to the root of problem (usually permisssions).
+
+If you are installing from root, you can do `sudo bower install --allow-root` (NOT recommended).
+***
