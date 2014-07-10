@@ -1,3 +1,5 @@
+##Frequently Asked Questions
+
 **1. "Error: failed to connect to [localhost:27017]"**
 
 **MongDB isn't running**, please run it before you run grunt...<br/>
