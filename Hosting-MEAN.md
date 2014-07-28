@@ -16,11 +16,12 @@ git push heroku master
 * [[Installing prerequisites on ubuntu 12.04 LTS]]
 * [[Apache httpd vhost configuration]]
 * [[nginx vhost configuration]]
+
 #### Hosting MEAN on a Windows Server
 * Install NPM, Mongo if you are runnning local DB
 * Add your site in IIS and set Application Pool to No Managed Code / Integrated.
 * You will need to give your site folder Read, Write access for the IUSER / Application Pool User. This is for the iisnode logging.
-* Install iisnode https://github.com/tjanczuk/iisnode - to do initial install test copy their examples to your site folder. They should all work though my express demo did not.
+* Install iisnode https://github.com/tjanczuk/iisnode - To test: after initial install copy their examples to your site folder. They should all work though my express demo did not. I ran their setupexample.bat and it destroyed my existing sites.
 * Copy your site from git into your site folder
 * Add a web.config - below and it should work.
 Web.config
