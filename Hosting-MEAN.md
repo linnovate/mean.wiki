@@ -12,7 +12,7 @@ git push heroku master
 ```
 #### AWS
 #### Azure
-### Hosting MEAN on a Linux Server
+#### Hosting MEAN on a Linux Server
 * [[Installing prerequisites on ubuntu 12.04 LTS]]
 * [[Apache httpd vhost configuration]]
 * [[nginx vhost configuration]]
