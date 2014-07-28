@@ -29,6 +29,7 @@ Web.config
  <?xml version="1.0" encoding="UTF-8"?>
 <configuration>
     <system.webServer>
+<!--webSocket used for Windows Azure-->
 		<!--<webSocket enabled="false" />-->
 		<handlers>
 			<add name="iisnode" path="server.js" verb="*" modules="iisnode" />
