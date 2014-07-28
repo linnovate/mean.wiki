@@ -16,3 +16,53 @@ git push heroku master
 * [[Installing prerequisites on ubuntu 12.04 LTS]]
 * [[Apache httpd vhost configuration]]
 * [[nginx vhost configuration]]
+#### Hosting MEAN on a Windows Server
+* Install NPM, Mongo if you are runnning local DB
+* Add your site in IIS and set Application Pool to No Managed Code / Integrated.
+* You will need to give your site folder Read, Write access for the IUSER / Application Pool User. This is for the iisnode logging.
+* Install iisnode https://github.com/tjanczuk/iisnode - to do initial install test copy their examples to your site folder. They should all work though my express demo did not.
+* Copy your site from git into your site folder
+* Add a web.config - below and it should work.
+Web.config
+```
+ <?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <system.webServer>
+		<!--<webSocket enabled="false" />-->
+		<handlers>
+			<add name="iisnode" path="server.js" verb="*" modules="iisnode" />
+		</handlers>
+		<rewrite>
+			<rules>
+				<!-- Don't interfere with requests for logs -->
+				<rule name="LogFile" patternSyntax="ECMAScript" stopProcessing="true">
+					<match url="^[a-zA-Z0-9_\-]+\.js\.logs\/\d+\.txt$"/>
+				</rule>
+
+				<!-- Don't interfere with requests for node-inspector debugging -->
+				<rule name="NodeInspector" patternSyntax="ECMAScript" stopProcessing="true">
+					<match url="^server.js\/debug[\/]?" />
+				</rule>
+
+				<!-- First we consider whether the incoming URL matches a physical file in the /public folder -->
+				<rule name="StaticContent">
+					<action type="Rewrite" url="public{REQUEST_URI}" />
+				</rule>
+
+				<!-- All other URLs are mapped to the Node.js application entry point -->
+				<rule name="DynamicContent">
+					<conditions>
+						<add input="{REQUEST_FILENAME}" matchType="IsFile" negate="True" />
+					</conditions>
+					<action type="Rewrite" url="server.js" />
+				</rule>
+			</rules>
+		</rewrite>
+		<iisnode
+		  watchedFiles="*.js;node_modules\*;packages\*;routes\*.js;views\*.jade;middleware\*.js"
+		  loggingEnabled="true"
+		  devErrorsEnabled="true"
+		  debuggingEnabled="true" />
+    </system.webServer>
+</configuration>
+```
