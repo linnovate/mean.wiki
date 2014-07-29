@@ -18,11 +18,12 @@ git push heroku master
 * [[nginx vhost configuration]]
 
 #### Hosting MEAN on a Windows Server
-* Install NPM, Mongo if you are runnning local DB
+* Install NPM
 * Add your site in IIS and set Application Pool to No Managed Code / Integrated.
-* You will need to give your site folder Read, Write access for the IUSER / Application Pool User. This is for the iisnode logging.
 * Install iisnode https://github.com/tjanczuk/iisnode - To test: after initial install copy their examples to your site folder. They should all work though my express demo did not. I ran their setupexample.bat and it destroyed my existing sites.
-* Copy your site from git into your site folder
+* Make sure to give your site folder Read, Write access for the IUSER / Application Pool User. This is for the iisnode logging to write the log file. Otherwise you will get errors.
+* Delete the iisnode site from your folder. Copy your site from git into your site folder. 
+* npm install / bower install
 * Add a web.config - below and it should work.
 Web.config
 ```
