@@ -49,3 +49,5 @@ Please try `node node_modules/bower/bin/bower install` from your project root. O
 
 If you are installing from root, you can do `sudo bower install --allow-root` (NOT recommended).
 ***
+** public/lib directory does not get created
+*Your .bowerrc has not been copied - If you're on a mac - @jpattisoninc [offered a way](https://github.com/linnovate/mean/issues/210#issuecomment-54874480) to make sure that dot files are being copied too.
