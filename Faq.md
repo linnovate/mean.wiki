@@ -48,6 +48,8 @@ Error: ENOENT, open '../myApp/bower_components/bootstrap/dist/css/bootstrap.css'
 Please try `node node_modules/bower/bin/bower install` from your project root. Or if you already have bower installed globally, you just run `bower install`. This should either install the missing file(s), or help lead to the root of problem (usually permisssions).
 
 If you are installing from root, you can do `sudo bower install --allow-root` (NOT recommended).
+
 ***
-** public/lib directory does not get created **<br/>
+
+**6. "public/lib directory does not get created" **<br/>
 Your .bowerrc has not been copied - If you're on a mac - @jpattisoninc [offered a way](https://github.com/linnovate/mean/issues/210#issuecomment-54874480) to make sure that dot files are being copied too.
