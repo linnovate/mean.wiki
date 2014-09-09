@@ -51,5 +51,5 @@ If you are installing from root, you can do `sudo bower install --allow-root` (N
 
 ***
 
-**6. "public/lib directory does not get created" **<br/>
+**6. "public/lib directory does not get created"**<br/>
 Your .bowerrc has not been copied - If you're on a mac - @jpattisoninc [offered a way](https://github.com/linnovate/mean/issues/210#issuecomment-54874480) to make sure that dot files are being copied too.
