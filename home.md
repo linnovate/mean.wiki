@@ -1,5 +1,7 @@
 * [[Getting Started]]
 * [[File Structure]]
+* [[Pakages]]
+* [[CLI]]
 * [[Support]]
 * [[Network]]
 
