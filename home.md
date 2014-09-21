@@ -1,5 +1,4 @@
 * [[MEAN Network]] 
-* [[Mean components diagram]] - created by Martin Genev from http://100percentjs.com
 * [[Support]]
 
 ***
