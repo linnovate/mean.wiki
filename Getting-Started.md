@@ -1,4 +1,3 @@
-<div id="something">xx</div>
 The mean.io docs are designed to give you the tools to be up and running quickly while still providing a good understanding of the technologies used, the design philosophy and usage information. The documentation project is ongoing and never ending so feel free to let us know you feel needs to be added or if there is anything that is not clear. Enjoy!
 
 The label Server indicates server side code
