@@ -1,0 +1,1 @@
+[mean.io](http://mean.io) is supported by [linnovate.net](http://www.linnovate.net)
