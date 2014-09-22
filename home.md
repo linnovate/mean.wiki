@@ -3,6 +3,7 @@
 * [[Pakages]]
 * [[CLI]]
 * [[Network]]
+* [[Core]]
 * [[Support]]
 
 
