@@ -1,6 +1,6 @@
 * [[Getting Started]]
 * [[File Structure]]
-* [[Pakages]]
+* [[Packages]]
 * [[CLI]]
 * [[Network]]
 * [[Core]]
