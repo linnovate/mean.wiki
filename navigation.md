@@ -1,7 +1,7 @@
-* [[Getting Started]]
-* [[File Structure]]
-* [[Packages]]
-* [[CLI]]
-* [[Network]]
-* [[Core]]
-* [[Support]]
+* [Getting Started](Getting Started)
+* [File Structure](File Structure)
+* [Packages](Packages)
+* [CLI](CLI)
+* [Network](Network)
+* [Core](Core)
+* [Support](Support)
