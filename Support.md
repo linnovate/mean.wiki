@@ -1,4 +1,4 @@
-* [Hosting MEAN](Hosting Mean)
+* [Hosting MEAN](Hosting-Mean)
 * [FAQ](Faq)
 
 
