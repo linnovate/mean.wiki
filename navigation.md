@@ -5,4 +5,4 @@
 * [Network](Network)
 * [Core](Core)
 * [Support](Support)
-* [Ubuntu 12-04 Prerequisites](Installing-prerequisites-on-ubuntu-12.04-lts.md)
+* [Ubuntu 12-04 Prerequisites](installing-prerequisites-on-ubuntu-12.04-lts.md)
