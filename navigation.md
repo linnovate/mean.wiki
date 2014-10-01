@@ -5,3 +5,4 @@
 * [Network](Network)
 * [Core](Core)
 * [Support](Support)
+* [UBUNTU ](Installing prerequisites on ubuntu 12.04 lts)
