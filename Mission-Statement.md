@@ -1,1 +1,3 @@
-To boldly go where no framework has gone below.
+* We know that ** MEAN.io** can make application development easier and faster.
+* We provide a web application framework which lets you provision, extend, develop and deploy modern mean stack applications with minimal friction.
+* We believe that fullstack javascript and the amazing development in the mobile, devices (IoT) and obviously browsers mean that javascript will dominate the future of web development languages and that it is a great language to master to cover all of the verticals above.
