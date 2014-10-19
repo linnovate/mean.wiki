@@ -8,7 +8,7 @@ Until that point we'll keep a support matrix for manual tests
 | Comments      | comments stat | - ||
 | gmap      | gmap satte     |   -||
 | upload | upload state     |    - ||
-|crop|-|-|-|
-|crop|-|-|-|
 |socket|-|-|-|
+|crop|-|-|-|
+|video|-|-|-|
 
