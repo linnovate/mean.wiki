@@ -5,3 +5,4 @@ All changes to a sites look, behaviour and contents is done by installing contri
 1. [[Custom packages]]
 1. [[Publishing packages]]
 1. [[Custom theming]] using a package
+1. [[Package testing matrix]]
