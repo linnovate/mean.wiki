@@ -3,7 +3,12 @@ Until that point we'll keep a support matrix for manual tests
 
 | Package        | 4.0           | 4.1  | Signed off|
 | ------------- |:-------------:| -----:|-----:|
-| comments      | comments stat | - ||
+| Tokens |-|-|-|
+| Translate |-|-|-|
+| Comments      | comments stat | - ||
 | gmap      | gmap satte     |   -||
 | upload | upload state     |    - ||
 |crop|-|-|-|
+|crop|-|-|-|
+|socket|-|-|-|
+
