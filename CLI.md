@@ -7,7 +7,6 @@ Installation
 The MEAN CLI should be installed as a global npm package.
 
  `$ [sudo] npm install -g meanio`
- 
 
 ## Help
 Help is readily available with the CLI. Any of the following will provide a list of all available mean commands.
@@ -27,3 +26,9 @@ To create a new MEAN app, run mean init. Name for the application is optional. I
 	$ cd [name] && npm install
 `	
 Note: git must be installed for this command to work properly.
+
+## Creating your own custom package
+To create you own mean package, Name for the package is required. The package will be created using the basic package [[file structure]] and will be found in /packages/custom/yourpackage
+`
+$ mean package [packageName]
+`
