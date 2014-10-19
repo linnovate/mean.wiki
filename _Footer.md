@@ -1,1 +1,1 @@
-[mean.io](http://mean.io) is supported by [linnovate.net](http://www.linnovate.net)
+[mean.io](http://mean.io) is a project by [linnovate](http://www.linnovate.net)
