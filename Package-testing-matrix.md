@@ -6,7 +6,7 @@ Until that point we'll keep a support matrix for manual tests
 | Tokens |-|-|-|
 | Translate |-|-|-|
 | Comments      | comments stat | - ||
-| gmap      | gmap satte     |   -||
+| gmap      | gmap state     |   -||
 | upload | upload state     |    - ||
 |socket|-|-|-|
 |crop|-|-|-|
