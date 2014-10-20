@@ -34,3 +34,10 @@ $ mean package [packageName]
 `
 
 ### User management
+
+To create a user simply register at http://localhost:3000/#!/auth/register
+Once a user is created you can assign a role to him - the default roles that come with mean are authenticated and admin.
+To check the current roles a user might have run -
+`mean user email`
+You should get a result that looks like this...
+
