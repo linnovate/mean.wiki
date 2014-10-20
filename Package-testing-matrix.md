@@ -4,7 +4,7 @@ Until that point we'll keep a support matrix for manual tests
 | Package        | 4.0           | 4.1  | Signed off|
 | ------------- |:-------------:| -----:|-----:|
 | Tokens |stable|-|20-Oct-2014 by Yonatan Ellman|
-| Translate |-|-|-|
+| Translate |stable|-|20-Oct-2014 by Yonatan Ellman|
 | Comments      | comments stat | - ||
 | gmap      | gmap state     |   -||
 | upload | upload state     |    - ||
