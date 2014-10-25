@@ -2,6 +2,7 @@
 * [[Getting Started]]
 * [[File Structure]]
 * [[Packages]]
+* [[Testing]]
 * [[CLI]]
 * [[Network]]
 * [[Support]]
