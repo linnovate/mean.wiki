@@ -3,9 +3,11 @@ The mean.io docs are designed to give you the tools to be up and running quickly
 ## PreRequisites
 MEAN is an acronym for MongoDB, Express, AngularJs and NodeJs. Our install process does a lot, but you still need some basic environement setup to use MEAN.
 
-1. MongoDB - [Download](http://www.mongodb.org/downloads) and Install mongodb - Make sure it's running on the default port (27017).
-1. Node.js - [Download](http://nodejs.org/download/) and Install Node.js
-1. git - Download git using a package manager or download it if you're on 
+<ul>
+<li><strong>MongoDB</strong> - [Download](http://www.mongodb.org/downloads) and Install mongodb - Make sure it's running on the default port (27017).</li>
+<li><strong>Node.js</strong> - [Download](http://nodejs.org/download/) and Install Node.js</li>
+<li>git - Download git using a package manager or download it if you're on </li>
+</ul>
 
 ## Installation
 Installation is a two 2 minute process and will give you all the components you need to get started.
