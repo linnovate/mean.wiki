@@ -1,17 +1,15 @@
 The mean.io docs are designed to give you the tools to be up and running quickly while still providing a good understanding of the technologies used, the design philosophy and usage information. The documentation project is ongoing and never ending so feel free to let us know you feel needs to be added or if there is anything that is not clear. Enjoy!
 
-The label Server indicates server side code
-
-The label Client indicates client side code
-
 ## Installation
 Installation is a two 2 minute process and will give you all the components you need to get started.
 
 
- ` > sudo npm install -g mean-cli  // Get the mean cmdline
+```bash
+ > sudo npm install -g mean-cli  // Get the mean cmdline
  > mean init myApp                    // create your first app
-  > cd myApp && npm install            // Install dependencies
-  > grunt                              // Launch mean`
+ > cd myApp && npm install            // Install dependencies
+ > grunt                              // Launch mean
+```
   
 Congratulations! You are now a MEAN developer
 
