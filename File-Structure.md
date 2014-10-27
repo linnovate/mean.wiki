@@ -15,39 +15,41 @@ Server side package code
 
 All of the Server side code resides in the /server directory.
 
-Server
-server
---- config						# Configuration Files (see below)
---- controllers                 # Server side logic goes here
---- models						# schema models goes here
---- routes						# rest api endpoints routing - here
---- views						# swig based html rendering - here
+### Server
+* server
+  * config						# Configuration Files (see below)
+  * controllers                 # Server side logic goes here
+  * models						# schema models goes here
+  * routes						# rest api endpoints routing - here
+  * views						# swig based html rendering - here
 Client side package code
 
 All of the Client side code resides in the /public directory.
 
 ### Client
-public
---- config						# Configuration Files (see below)
---- controllers                 # Client side logic goes here
---- routes						# Angular routes defined here
---- views						# Angular view files found here
---- services					# Angular service files found here
---- directives					# Angular directive files found here
-Configuration files
+* public
+  * config						# Configuration Files (see below)
+  * controllers                 # Client side logic goes here
+  * routes						# Angular routes defined here
+  * views						# Angular view files found here
+  * services					# Angular service files found here
+  * directives					# Angular directive files found here
+
+### Configuration files
 
 All the configuration code resides in the /config directory. Different environment configurations (testing, development, production) can be defined within the env directory.
 
 ### Server
-config
---- env						# Configuration Files
------ all.js                # General configuration for all environments
------ development.js		# Development specific
------ production.js			# Production specific
---- express.js				# Express middleware
+
+* config
+  * env						# Configuration Files
+  * all.js                # General configuration for all environments
+  * development.js		# Development specific
+  * production.js			# Production specific
+  * express.js				# Express middleware
 Limit changing code in express.js as it will make upgrading more challenging in the future
 
-Packages code
+### Packages code
 
 All of the Packages code resides in the /packages directory.
 
