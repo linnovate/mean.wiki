@@ -3,12 +3,15 @@ From v0.4.0 all the application code has been integrated into a number of packag
 
 ### Project File Structure
 
+`
 config
-*  env						# Configuration Files
-  * all.js                # General configuration for all environments
-  *  development.js		# Development specific
-  * production.js			# Production specific
-  * express.js				# Express middleware
+-  env						# Configuration Files
+--- all.js                # General configuration for all environments
+---  development.js		# Development specific
+--- production.js			# Production specific
+--- express.js				# Express middleware
+`
+
 
 packages					# See Below
 Server side package code
