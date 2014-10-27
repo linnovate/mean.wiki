@@ -1,7 +1,7 @@
-File Structure
+## File Structure
 From v0.4.0 all the application code has been integrated into a number of packages. Each package uses MVC on the server and client. Below is the overall file structure as well as the package file structure
 
-Project File Structure
+### Project File Structure
 
 config
 *  env						# Configuration Files
@@ -26,7 +26,7 @@ Client side package code
 
 All of the Client side code resides in the /public directory.
 
-Client
+### Client
 public
 --- config						# Configuration Files (see below)
 --- controllers                 # Client side logic goes here
@@ -38,7 +38,7 @@ Configuration files
 
 All the configuration code resides in the /config directory. Different environment configurations (testing, development, production) can be defined within the env directory.
 
-Server
+### Server
 config
 --- env						# Configuration Files
 ----- all.js                # General configuration for all environments
