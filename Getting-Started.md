@@ -5,7 +5,7 @@ Installation is a two 2 minute process and will give you all the components you 
 
 
 ```bash
- > sudo npm install -g mean-cli  // Get the mean cmdline
+ > sudo npm install -g mean-cli       // Get the mean cmdline
  > mean init myApp                    // create your first app
  > cd myApp && npm install            // Install dependencies
  > grunt                              // Launch mean
