@@ -6,7 +6,7 @@ MEAN is an acronym for MongoDB, Express, AngularJs and NodeJs. Our install proce
 <ul>
 <li><strong>MongoDB</strong> - [Download](http://www.mongodb.org/downloads) and Install mongodb - Make sure it's running on the default port (27017).</li>
 <li><strong>Node.js</strong> - [Download](http://nodejs.org/download/) and Install Node.js</li>
-<li>git - Download git using a package manager or download it if you're on </li>
+<li><strong>git</strong> - Download git using a package manager or download it if you're on </li>
 </ul>
 
 ## Installation
