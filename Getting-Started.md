@@ -8,7 +8,7 @@ The label Client indicates client side code
 Installation is a two 2 minute process and will give you all the components you need to get started.
 
 
- ` > sudo npm install -g meanio@latest  // Get the mean cmdline
+ ` > sudo npm install -g mean-cli  // Get the mean cmdline
  > mean init myApp                    // create your first app
   > cd myApp && npm install            // Install dependencies
   > grunt                              // Launch mean`
