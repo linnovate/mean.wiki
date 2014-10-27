@@ -1,7 +1,7 @@
 The mean.io docs are designed to give you the tools to be up and running quickly while still providing a good understanding of the technologies used, the design philosophy and usage information. The documentation project is ongoing and never ending so feel free to let us know you feel needs to be added or if there is anything that is not clear. Enjoy!
 
 ## PreRequisites
-MEAN is an acronym for MongoDB, Express, AngularJs and NodeJs. Our install process does a lot, but you still need some basic environement setup to use MEAN.
+MEAN is an acronym for MongoDB, Express, AngularJs and NodeJs. We need to install some of these before we begin.
 
 <ul>
 <li><strong>MongoDB</strong> - [Download](http://www.mongodb.org/downloads) and Install mongodb - Make sure it's running on the default port (27017).</li>
