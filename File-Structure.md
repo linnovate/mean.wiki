@@ -16,7 +16,7 @@ config
 packages					# See Below
 Server side package code
 
-All of the Server side code resides in the /server directory.
+All of the Server side code resides in the node_modules/meanio/lib directory.
 
 ### Server
 * server
@@ -27,7 +27,7 @@ All of the Server side code resides in the /server directory.
   * views						# swig based html rendering - here
 Client side package code
 
-All of the Client side code resides in the /public directory.
+All of the Client side code resides in the node_modules/meanio/libdirectory.
 
 ### Client
 * public
