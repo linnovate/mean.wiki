@@ -1,8 +1,8 @@
-
 * [Overview](Overview)
 * [Getting Started](Getting-Started)
 * [File Structure](File-Structure)
 * [Packages](Packages)
+* [Core](Core)
 * [Testing](Testing)
 * [CLI](CLI)
 * [Network](Network)
