@@ -1,6 +1,13 @@
 ### Overview
 The way mean can provide fullstack functionality within a single package is by providing server and client (public) functionality within each one of the packages we use in a system
 
+### Files
+```
+/ [app.js](app)                      # main package manifest 
+/ README.md
+/ package.json
+/ bower.json
+```
 ### Server
 ```
 / server
