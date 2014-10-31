@@ -1,3 +1,6 @@
+### Overview
+The way mean can provide fullstack functionality within a single package is by providing server and client (public) functionality within each one of the packages we use in a system
+
 ### Server
 ```
 / server
