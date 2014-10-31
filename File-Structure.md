@@ -27,18 +27,6 @@ All of the Client side code resides in the node_modules/meanio/libdirectory.
   * services			# Angular service files found here
   * directives		        # Angular directive files found here
 
-### Configuration files
-
-All the configuration code resides in the /config directory. Different environment configurations (testing, development, production) can be defined within the env directory.
-
-
-* config
-  * env						# Configuration Files
-  * all.js                # General configuration for all environments
-  * development.js		# Development specific
-  * production.js			# Production specific
-  * express.js				# Express middleware
-Limit changing code in express.js as it will make upgrading more challenging in the future
 
 ### Packages code
 
