@@ -3,10 +3,10 @@ The way mean can provide fullstack functionality within a single package is by p
 
 ### Files
 ```
-/ [app.js](app)                      # main package manifest 
-/ README.md
-/ package.json
-/ bower.json
+/ app.js                    # main package manifest 
+/ README.md                 # Package (markdown rendered) README file
+/ package.json              # node dependencies for package
+/ bower.json                # client side dependencies for package
 ```
 ### Server
 ```
