@@ -1,1 +1,0 @@
-[mean.io](http://mean.io) is a project by [linnovate](http://www.linnovate.net)
