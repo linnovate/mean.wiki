@@ -1,18 +1,18 @@
 ## File Structure
-From v0.4.0 all the application code has been integrated into a number of packages. Each package uses MVC on the server and client. Below is the overall file structure as well as the package file structure
+From v0.4.x all the application code has been integrated into a number of packages. Each package uses MVC on the server and client. Below is the overall file structure as well as the package file structure
 
 ### Project File Structure
-
+[config](fs-config)
+* 
 ```
 config
-*  env						# Configuration Files
-  * all.js                # General configuration for all environments
-  *  development.js		# Development specific
-  * production.js			# Production specific
-  * express.js				# Express middleware
+/ env			# Configuration Files
+  / all.js              # General configuration for all environments
+  / development.js      # Development specific
+  / production.js	# Production specific
+  / express.js		# Express middleware
 ```
 
-packages					# See Below
 Server side package code
 
 All of the Server side code resides in the node_modules/meanio/lib directory.
