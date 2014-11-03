@@ -7,4 +7,4 @@
 * [CLI](CLI)
 * [Network](Network)
 * [Support](Support)
-* [Tutorial] - work in progress
+* [Tutorial](Tutorial) - work in progress
