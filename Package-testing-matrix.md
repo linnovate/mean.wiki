@@ -5,8 +5,8 @@ Until that point we'll keep a support matrix for manual tests
 | ------------- |:-------------:| -----:|-----:|
 | Tokens |stable|-|20/10/14 by Yonatan Ellman|
 | Translate |stable|-|20/10 by Yonatan Ellman|
-| Comments      | comments stat | - ||
-| gmap      | gmap state     |   -||
+| Comments      | -| - ||
+| gmap      | broken     |   -||
 | upload | upload state     |    - ||
 |socket|stable|-|6/11 by lior |
 |crop|-|-|-|
