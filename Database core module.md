@@ -51,6 +51,15 @@ ArticleSchema.path('content').validate(function(content) {
   return !!content;
 }, 'Content cannot be blank');
 
+
+/**
+ * methods
+ */
+
+ArticleSchema.methods.spacesLessTitle = function () {
+  return this.title.replace(/\s/g, '');
+};
+
 /**
  * Statics
  */
