@@ -1,6 +1,6 @@
 DB core module introduces interfaces and agreements which allows developers to create one or more database connections in order to store data to permanent storage required by their packages. Core will load (using nodejs **require** function) each and every file located in packages **/server/model/** directory. Order of file loading is defined by the operating system, and function used to read directory is documented in **[nodejs documentation](http://nodejs.org/api/fs.html#fs_fs_readdirsync_path)** more thoroughly. Requiring a file using **[nodejs require function](http://nodejs.org/api/globals.html#globals_require)** gives developer an option to export some functions or variables of interest to external user of required file. In other words, file will be executed and if developer wants something back from that require call, module.exports variable is used. This very convenient mechanism which allows package developer two possibilities. Let's check them out.
 
-# Execute model file and give nothing back
+### Execute model file and give nothing back
 This approach gives developer an opportunity to do almost whatever he wants. Default Mongo db connection is created at bare beginning of DB core module creation (details about default db configuration will be explained later) and, due to mongoose node module package properties, available by default after each and every **require('mongoose')** call at the model file loading time. Developer can simply implement schemata and create models using mongoose API and those will be available to any piece of software via require('mongoose') call. In order to learn more about how to use mongoose, please read the  **[mongoose guide](http://mongoosejs.com/docs/guide.html)**. So, in this regime, developer is one who is responsible for creating schemata and baking models from them, simply load and forget.
 
 There are several notes one should take into consideration with this regime. Most important draw back of this approach is lack of schemata extension possibilities. Once model is created (please, consult mongoose documentation regarding this issue) there is no way for developer to extend that schema used for model with one more field or method or static or any other property. If a extension option is required for your package, this is not a approach that will suite requirements. Here is a simple example: let's thing about articles schema which should store some article information within. So, once model is created within some package, there is no way for developer to install a package which will insert some field in articles schema, for example, longitude and latitude where this article was recorded or tags or some other related data. 
@@ -76,7 +76,7 @@ mongoose.model('Article', ArticleSchema);
 
 Example is a bit modified version of meanio articles package model implementation. If you're familiar with mongoose, this example is very clear to you.
 
-# Execute model file and give structure back
+### Execute model file and give structure back
 
 This approach is bit more flexible regarding schemata extension and DB connections on one side, but more restrictive regarding of database system itself on the other: mongodb is the only solution (for now).
 
@@ -140,7 +140,7 @@ And that's about it. This way, core will take structure, remember it and expand 
 
 After core has loaded all packages (package loading time) and bit before it opens listening ports making system actually public (package execution time), all stored schemata will be compiled to mongoose models making them available to packages.
 
-# Nice, but how should I get model?
+### Nice, but how should I get model?
 
 First approach is an easy situation, use require('mongoose').model for it. If you have decided to take second approach, how you should get model and execute some queries on them? Take look at the code bellow:
 
@@ -157,7 +157,7 @@ There are two important functions which we injected into mongoose instance:
 `mongoose.alias_MEANIODB_exists(alias)` will provide info to developer if given alias has been registered to system.
 `mongoose.get_MEANIODB_connection(alias)` will return mongoose db connection suitable for further queries.
 
-# Finally db aliases?
+### Finally db aliases?
 
 DB aliases are shorthand, human friendly name for database connection. Developer can configure as many connections as he requires, for now statically, from configuration file only.
 So if you open config file, there is config for default db connection, simple `db:connection_string` field. To create other connections developer should configure dbs field as well (db field remains, and that connection is considered as default one) to something like this:
