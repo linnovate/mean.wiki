@@ -13,8 +13,11 @@ Attendees: Andrija, Ofer, Ryan, Lior, Milos, Almog
 ### Whats missing
 1. Decoupling the visualisations (ability to supply the front-end part as an optional package)
 
+### Notes
+1. reduce use of scope.
+1. Best practices standard.
 
-### Checklist
+### ToDo
 1. Profiling
 1. Testing core
 1. Security (get_config?)
