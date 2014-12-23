@@ -8,13 +8,13 @@ Attendees: Andrija, Ofer, Ryan, Lior, Milos, Almog
 1. Move to Object oriented 
 1. "module" module.
 1. Performance boost (need to measure)
-\
+
 ### Whats missing
 1. Decoupling the visualisations (ability to supply the front-end part as an optional package)
 
 ### Notes
 1. reduce use of scope.
-1. Best practices standard.
+1. Best practices standard - https://github.com/johnpapa/angularjs-styleguide
 
 ### ToDo
 1. Profiling
