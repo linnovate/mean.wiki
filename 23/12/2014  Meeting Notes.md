@@ -8,8 +8,7 @@ Attendees: Andrija, Ofer, Ryan, Lior, Milos, Almog
 1. Move to Object oriented 
 1. "module" module.
 1. Performance boost (need to measure)
-1. Modular core
-
+\
 ### Whats missing
 1. Decoupling the visualisations (ability to supply the front-end part as an optional package)
 
