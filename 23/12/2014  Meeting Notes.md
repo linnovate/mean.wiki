@@ -20,3 +20,4 @@ Attendees: Andrija, Ofer, Ryan, Lior, Milos, Almog
 1. Profiling
 1. Testing core
 1. Security (get_config?)
+1. Testing
