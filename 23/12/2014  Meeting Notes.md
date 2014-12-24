@@ -2,7 +2,7 @@
 Attendees: Andrija, Ofer, Ryan, Lior, Milos, Almog
 
 ### State of 0.5
-1. Db abstraction (for more info on this matter, consult [Abstraction Layers and Engines](https://github.com/linnovate/meanio/wiki/Abstraction-layers-and-Engines) ). Abstraction layers for DB manipulation and the server instance (Express/Hapijs) still remain a proof-of-concept, but more work will be put on that side to support different DB systems and different application server frameworks.
+1. Db abstraction (for more info on this matter, consult [Abstraction Layers and Engines](https://github.com/linnovate/meanio/wiki/Abstraction-layers-and-Engines)). Abstraction layers for DB manipulation and the server instance (Express/Hapijs) still remain a proof-of-concept, but more work will be put on that side to support different DB systems and different application server frameworks.
 1. Dependency injection. Currently the [lazy-dependable](https://github.com/andrija-hers/lazy-dependable) performs this task in the ng branch, and the performance is still not an issue - especially with regards to possible optimizations in defining the dependency resolvers/consumers (prefer using the array notation over hardcoding the names of input parameters).
 1. Aggregation changes. Aggregation is not a separate Core module any more, but a part of the Module Core module. Separating the Module handling from Aggregation was not a good software design choice ever. Finally these two software layers are put in the same logical unit - where they used to belong all the time.
 1. Move to Object oriented. Andrija should post several Wiki pages describing the concept of using OOP techniques in order to turn mean.io into a framework.
