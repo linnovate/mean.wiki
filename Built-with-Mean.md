@@ -7,5 +7,5 @@ This index will evolve in to a registry of sites built with mean - to get you ge
 |  Name | URL   | Developed by   |  
 |---|---|---|
 |  Makeapoint | http://makeapoint.org |[Linnovate](http://www.linnovate.net)   |
-|  AtomDesign | http://www.atomdesigns.co.uk/#!/  |  [Linnovate](http://www.linnovate.net) |
+|  AtomDesign | http://www.atomdesigns.co.uk |  [Linnovate](http://www.linnovate.net) |
 |  Milkshayk | http://milkshayk.com  |  [Linnovate](http://www.linnovate.net) |
