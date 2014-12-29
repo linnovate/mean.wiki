@@ -12,3 +12,4 @@ This index will evolve in to a registry of sites built with mean - to get you ge
 |  Mean.io | http://mean.io | [Linnovate](http://www.linnovate.net) |
 |  linnovate IL | http://linnovate.co.il | [Linnovate](http://www.linnovate.net) |
 |Mcalc|http://mcalc.net|[Milos Stanic](https://github.com/MilosStanic)|
+| Intelling.io |http://intelling.io|[Jen Looper](http://intelling.io)|
