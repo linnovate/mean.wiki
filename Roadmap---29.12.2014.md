@@ -1,3 +1,4 @@
+
 * **Atendees** - Almog, Milos, Dipen, Pratik, Lior, Elroi, Ofer
 * **Recording** - https://www.youtube.com/watch?v=Kvz0Cjf_rds&feature=youtu.be
 
