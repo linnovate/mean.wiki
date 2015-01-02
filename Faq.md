@@ -53,3 +53,11 @@ If you are installing from root, you can do `sudo bower install --allow-root` (N
 
 **6. "public/lib directory does not get created"**<br/>
 Your .bowerrc has not been copied - If you're on a mac - @jpattisoninc [offered a way](https://github.com/linnovate/mean/issues/210#issuecomment-54874480) to make sure that dot files are being copied too.
+
+***
+
+**7. "Consecutive Async DELETE responses aren't returned to the browser"**<br/>
+When attempting to perform consecutive Async DELETE requests as a result of user interaction (e.g. removing items from a table), after a few have completed, subsequent DELETE responses don't return to the browser. If you have Sophos Anti-Virus installed, please disable Web Protection.
+
+http://community.sophos.com/t5/Sophos-EndUser-Protection/Sophos-Anti-Virus-9-2-2-Web-Protection-interfering-with-AJAX/td-p/55241
+https://github.com/linnovate/mean/issues/987 
