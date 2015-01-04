@@ -1,6 +1,6 @@
 ##Frequently Asked Questions
 
-**1. "Error: ENOENT, no such file or directory '/home/openraid/nag/bower_components/jquery/dist/jquery.min.map'
+#### 1. "Error: ENOENT, no such file or directory '/home/openraid/nag/bower_components/jquery/dist/jquery.min.map'
 "**
 
 **Did you install as root?**
@@ -10,7 +10,7 @@ You can run it with the `--allow-root` flag but you should not be running mean a
 
 ***
 
-**2. "Error: failed to connect to [localhost:27017]"**
+#### 2. "Error: failed to connect to [localhost:27017]"
 
 **MongoDB isn't running**, please run it before you run node server...<br/>
 Consider MongoDB a program that needs to be running before you can run grunt on your MEAN project.<br/>
@@ -27,21 +27,21 @@ At that point, you can navigate to http://localhost:3000
 
 [Mcferren](https://github.com/mcferren) thanks for the [explanation](https://github.com/linnovate/mean/issues/100#issuecomment-31691289)
 ***
-**3. "I run grunt but see a white screen with nothing in it"**<br/>
+#### 3. "I run grunt but see a white screen with nothing in it"
 Either you havn't run npm install or it in turn did not trigger bower install
 ***
-**4. "I run grunt as documented but get a command line not found"**<br/>
+#### 4. "I run grunt as documented but get a command line not found"
 Install grunt-cli globally - `npm install grunt-cli -g`
 ***
-**5. "I get Error: EMFILE, too many open files” in npm install."**<br/>
+#### 5. "I get Error: EMFILE, too many open files” in npm install."**
 See http://otaqui.com/blog/1618/how-to-fix-error-emfile-too-many-open-files-from-yeoman-and-npm/<br>
 or - set your ulimit higher if using a Mac
 `ulimit -n 1024`
 ***
-**6. "Even after installing git, I still get 'Prerequisite not installed : git' error when I try `mean init`."**<br/>
+#### 6. "Even after installing git, I still get 'Prerequisite not installed : git' error when I try `mean init`."
 Does `git -v` work from the command line? If not, you probably need to add the `git` executable to your PATH.
 ***
-**7. "I get the following issue when opening my mean app in a browser. MongoDB seems to be running fine, and the grunt command works fine."**
+#### 7. "I get the following issue when opening my mean app in a browser. MongoDB seems to be running fine, and the grunt command works fine."
 ```
 [nodemon] starting node --debug server.js
 debugger listening on port 5858
@@ -61,12 +61,12 @@ If you are installing from root, you can do `sudo bower install --allow-root` (N
 
 ***
 
-**8. "public/lib directory does not get created"**<br/>
+#### 8. "public/lib directory does not get created"
 Your .bowerrc has not been copied - If you're on a mac - @jpattisoninc [offered a way](https://github.com/linnovate/mean/issues/210#issuecomment-54874480) to make sure that dot files are being copied too.
 
 ***
 
-**9. "Consecutive Async DELETE responses aren't returned to the browser"**<br/>
+#### 9. "Consecutive Async DELETE responses aren't returned to the browser"
 When attempting to perform consecutive Async DELETE requests as a result of user interaction (e.g. removing items from a table), after a few have completed, subsequent DELETE responses don't return to the browser. If you have Sophos Anti-Virus installed, please disable Web Protection.
 
 http://community.sophos.com/t5/Sophos-EndUser-Protection/Sophos-Anti-Virus-9-2-2-Web-Protection-interfering-with-AJAX/td-p/55241
