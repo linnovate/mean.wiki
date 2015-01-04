@@ -11,6 +11,6 @@ This index will evolve in to a registry of sites built with mean - to get you ge
 | Intelling.io |http://intelling.io|[Jen Looper](http://intelling.io)|
 | Linnovate IL | http://linnovate.co.il | [Linnovate](http://www.linnovate.net) |
 |  Makeapoint | http://makeapoint.org |[Linnovate](http://www.linnovate.net)   |
+| Mcalc |http://mcalc.net|[Milos Stanic](https://github.com/MilosStanic)|
 |  Mean.io | http://mean.io | [Linnovate](http://www.linnovate.net) |
 |  Milkshayk | http://milkshayk.com  |  [Linnovate](http://www.linnovate.net) |
-|Mcalc|http://mcalc.net|[Milos Stanic](https://github.com/MilosStanic)|
