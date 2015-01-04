@@ -1,7 +1,5 @@
-|   	| OSX  	|   Linux	| Windows   	|   	
-|---	|---	|---	|---	|
-|  Node 	|   	|sudo apt-get install python-software-properties python g++ make
-sudo add-apt-repository ppa:chris-lea/node.js
-sudo apt-get update sudo apt-get install nodejs	|   	|
-|   	|   	|   	|   	|
-|   	|   	|   	|   	| 
+| OS  | Node   | MongoDB   | Git |
+|---|---|---|---|
+| OSX   |   x|   x|x|
+|  Linux |  x |x   |x|
+| Windows | x| x| x|
