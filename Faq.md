@@ -1,6 +1,6 @@
 ##Frequently Asked Questions
 
-#### 1. "Error: ENOENT, no such file or directory '/home/openraid/nag/bower_components/jquery/dist/jquery.min.map'
+#### 1. "Error: ENOENT, no such file or directory '...bower_components/jquery/dist/jquery.min.map'
 "
 
 **Did you install as root?**
