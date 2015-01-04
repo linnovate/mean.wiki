@@ -10,6 +10,7 @@ This index will evolve in to a registry of sites built with mean - to get you ge
 | ChiefAngel| http://chiefangel.com | [Almog Baku](https://github.com/AlmogBaku)|
 | Intelling.io |http://intelling.io|[Jen Looper](http://intelling.io)|
 | Linnovate IL | http://linnovate.co.il | [Linnovate](http://www.linnovate.net) |
+| Loowid |https://www.loowid.com||
 |  Makeapoint | http://makeapoint.org |[Linnovate](http://www.linnovate.net)   |
 | Mcalc |http://mcalc.net|[Milos Stanic](https://github.com/MilosStanic)|
 |  Mean.io | http://mean.io | [Linnovate](http://www.linnovate.net) |
