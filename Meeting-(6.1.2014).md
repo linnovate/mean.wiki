@@ -5,5 +5,6 @@
 * HelloGitty
 A turorial to teach end to end app building of a mean based single page application
 * Installation speed
+  * Mean size is 250MB
   * https://github.com/linnovate/mean-cli/issues/83
   * 
