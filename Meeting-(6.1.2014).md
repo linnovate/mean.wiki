@@ -1,0 +1,9 @@
+* Recording - https://www.youtube.com/watch?v=kseXJvpdT3I&feature=youtu.be
+* General things
+** jwt.io - security based on token signature
+** swagger.io - Implicit api browsing and API introspection
+* HelloGitty
+A turorial to teach end to end app building of a mean based single page application
+* Installation speed
+**
+** 
