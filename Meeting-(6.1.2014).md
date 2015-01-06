@@ -13,5 +13,5 @@ A turorial to teach end to end app building of a mean based single page applicat
     * karma* - ~45MB
   * Action Items
     * [prompt user regarding installation of `mean-admin`](https://github.com/linnovate/mean-cli/issues/83)
-    * [Make sure that if you choose gulp you install gulp deps and if grunt - grunt deps
+    * [Make sure that if you choose gulp you install gulp deps and if grunt - grunt deps]()
  
