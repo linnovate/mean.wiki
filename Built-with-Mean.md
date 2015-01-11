@@ -15,3 +15,4 @@ This index will evolve in to a registry of sites built with mean - to get you ge
 | Mcalc |http://mcalc.net|[Milos Stanic](https://github.com/MilosStanic)|
 |  Mean.io | http://mean.io | [Linnovate](http://www.linnovate.net) |
 |  Milkshayk | http://milkshayk.com  |  [Linnovate](http://www.linnovate.net) |
+|  KnowRick | https://knowrick.com/  |  [Code With Intent](http://codewithintent.com/) |
