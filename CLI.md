@@ -6,7 +6,7 @@ The MEAN CLI is available via npm as meanio. See the installation section for de
 Installation
 The MEAN CLI should be installed as a global npm package.
 
- `$ [sudo] npm install -g meanio`
+ `$ [sudo] npm install -g mean-cli`
 
 ### Help
 Help is readily available with the CLI. Any of the following will provide a list of all available mean commands.
