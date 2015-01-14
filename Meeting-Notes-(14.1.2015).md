@@ -6,8 +6,10 @@
   * @pratik60 has added a cool line to the dependencies that lets us test the ng branch better
   * We decided to rename the release to 0.4.3
   * Best standards sprint #1
+    * ditch anonymous functions and change to declartive and actual function names
+    * Move to [controller as vm](https://github.com/johnpapa/angularjs-styleguide#style-y032) syntax
 * 0.5 
-  * Multiple DB support
+  * Main theme: Multiple DB support
 * The Future
   * @Almogbaku raised the issue of using more es6 and browserify
   * This should probably be a part of the technological candidate for mean2 (drumroll)
