@@ -1,6 +1,4 @@
-<iframe width="420" height="315" src="http://www.youtube.com/embed/ymaXH33Yyg4" frameborder="0" allowfullscreen></iframe>
-
-* Attendees - Andrija, @Milos, @Brock Mckean
+* Attendees - Andrija, @Milos, @Brock Mckean, @liorkesos, @almogBaku
 * Recording - http://youtu.be/ymaXH33Yyg4
 * General things
   * Merge the compression commit...
