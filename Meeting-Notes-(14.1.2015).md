@@ -5,7 +5,7 @@
 * 0.4.3 news
   * @pratik60 has added a cool line to the dependencies that lets us test the ng branch better
   * We decided to rename the release to 0.4.3
-  * Best standards sprint #1
+  * Best standards sprint #1 - based on [john papa's ](https://github.com/johnpapa/angularjs-styleguide) style guide
     * ditch anonymous functions and change to [bindable on top](https://github.com/johnpapa/angularjs-styleguide#style-y033)
     * Move to [controller as vm](https://github.com/johnpapa/angularjs-styleguide#style-y032) syntax
 * 0.5 
