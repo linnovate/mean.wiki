@@ -1,5 +1,5 @@
 * Attendees - Andrija, @Milos, @Brock Mckean
-* Recording - TBD....
+* Recording - http://youtu.be/ymaXH33Yyg4
 * General things
   * Merge the compression commit...
 * 0.4.3 news
