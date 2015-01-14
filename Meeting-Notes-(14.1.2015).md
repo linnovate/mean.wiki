@@ -1,3 +1,4 @@
+* Attendees - Andrija, @Milos, @Brock Mckean
 * Recording - 
 * General things
   * Merge the compression commit
