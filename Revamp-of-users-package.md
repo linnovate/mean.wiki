@@ -4,7 +4,7 @@ Putting a login form into a modal has proven to be impossible, due to the fact, 
 
 After discussing with Andrija Petrovic about best practices in AngularJS I have decided to move `login()`, `register()`, and other functions into the MeanUser service which can be reused by my own app. Also, I needed a way to stop mean.io from changing state to `auth.login`on failed logins, and yet be able to display errors in my login popup modal. That's why I introduced `$rootScope` events being emitted on login fail and register error. Also, the `users` package was using `window` global variable, and I changed that to `$window` as recommended by AngularJS. 
 
-One other bug that popped up during the redesign of `users` package was the fact that AngularJS does not send `req.get('referer')` with HTTP requests, but only with HTTPS requests, and what's more, it is impossible to change the request header on `$http` to manually inject the referrer into the request header. 
+One other bug that popped up during the redesign of `users` package was the fact that AngularJS does not send `req.get('referer')` with HTTP requests, but only with HTTPS requests, and what's more, it is impossible to change the request header on `$http` to manually inject the referrer into the request header. That is why I am sending the referrer in the request data. 
 
 Why has this behavior remained unnoticed so far? The intended behavior of `login()` is to redirect users back to referring URL after successful login. But since the default installation of mean.io has no URLs available other than `'/'`, it has slipped under the radar. 
 
