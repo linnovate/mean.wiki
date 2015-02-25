@@ -8,6 +8,7 @@ This index will evolve in to a registry of sites built with mean - to get you ge
 |---|---|---|
 |  AtomDesign | http://www.atomdesigns.co.uk |  [Linnovate](http://www.linnovate.net) |
 | ChiefAngel| http://chiefangel.com | [Almog Baku](https://github.com/AlmogBaku)|
+|DandaLinvoa|http://www.dandalinvoa.com/#!/||
 |FillInForMe|http://www.fillinfor.me|[Tyler Lanagan](https://github.com/Squ34k3rZ)|
 |Find Playdate|http://find-playdate.com/||
 | Intelling.io |http://intelling.io|[Jen Looper](http://intelling.io)|
