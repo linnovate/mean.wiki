@@ -70,3 +70,8 @@ When attempting to perform consecutive Async DELETE requests as a result of user
 
 http://community.sophos.com/t5/Sophos-EndUser-Protection/Sophos-Anti-Virus-9-2-2-Web-Protection-interfering-with-AJAX/td-p/55241
 https://github.com/linnovate/mean/issues/987 
+
+***
+
+### 10. "Grunt /Gulp is falling because of js errors and css errors which I cant (or don't care to) fix"
+Run them with ``` gulp -f or grunt -f``` to disregard the jshint errors or read about how to configure jshint to ignore them permanently here - http://jshint.com/docs/
