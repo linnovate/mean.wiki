@@ -7,17 +7,16 @@ This index will evolve in to a registry of sites built with mean - to get you ge
 |  Name | URL   | Developed by   |  
 |---|---|---|
 |  AtomDesign | http://www.atomdesigns.co.uk |  [Linnovate](http://www.linnovate.net) |
-| ChiefAngel| http://chiefangel.com | [Almog Baku](https://github.com/AlmogBaku)|
 |DandaLinvoa|http://www.dandalinvoa.com||
 |FillInForMe|http://www.fillinfor.me|[Tyler Lanagan](https://github.com/Squ34k3rZ)|
 |Find Playdate|http://find-playdate.com/||
 | Intelling.io |http://intelling.io|[Jen Looper](http://intelling.io)|
 | Linnovate IL | http://linnovate.co.il | [Linnovate](http://www.linnovate.net) |
 | Loowid |https://www.loowid.com|[Loowid](https://www.loowid.com)|
-|  Makeapoint | http://makeapoint.org |[Linnovate](http://www.linnovate.net)   |
+| Makeapoint | http://makeapoint.org |[Linnovate](http://www.linnovate.net)   |
 | Mcalc |http://mcalc.net|[Milos Stanic](https://github.com/MilosStanic)|
-|  Mean.io | http://mean.io | [Linnovate](http://www.linnovate.net) |
-|  Milkshayk | http://milkshayk.com  |  [Linnovate](http://www.linnovate.net) |
-|  KnowRick | https://knowrick.com/  |  [Code With Intent](http://codewithintent.com/) |
-|  PlugMob | https://plugmob.com/  |  [AppMagma](http://appmagma.com/) |
-|  OpenGraph.io | http://opengraph.io/  |  [AppMagma](http://appmagma.com/) |
+| Mean.io | http://mean.io | [Linnovate](http://www.linnovate.net) |
+| Milkshayk | http://milkshayk.com  |  [Linnovate](http://www.linnovate.net) |
+| KnowRick | https://knowrick.com/  |  [Code With Intent](http://codewithintent.com/) |
+| PlugMob | https://plugmob.com/  |  [AppMagma](http://appmagma.com/) |
+| OpenGraph.io | http://opengraph.io/  |  [AppMagma](http://appmagma.com/) |
