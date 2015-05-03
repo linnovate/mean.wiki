@@ -20,3 +20,4 @@ This index will evolve in to a registry of sites built with mean - to get you ge
 | KnowRick | https://knowrick.com/  |  [Code With Intent](http://codewithintent.com/) |
 | PlugMob | https://plugmob.com/  |  [AppMagma](http://appmagma.com/) |
 | OpenGraph.io | http://opengraph.io/  |  [AppMagma](http://appmagma.com/) |
+| Xtras | [xtras@playstore](https://play.google.com/store/apps/details?id=com.ionicframework.xtras758914)||
