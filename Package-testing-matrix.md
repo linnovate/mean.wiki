@@ -8,8 +8,8 @@ Until that point we'll keep a support matrix for manual tests
 | Comments     |stable | -| - |Yonatan|
 | Ga|stable|-|-|Yonatan|
 | gmap      | broken     |-|-|Lior|
-| upload | state     |-|-|Orit|
-|mean-admin|state|-|-|Orit|
+| upload | stable     |stable|stable|Orit|
+|mean-admin|state|-|comes with mean|Orit|
 |socket|stable|-|-|Orit|
 |crop|-|-|-|Orit|
 |video|-|-|-|Lior|
