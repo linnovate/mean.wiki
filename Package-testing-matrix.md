@@ -6,6 +6,7 @@ Until that point we'll keep a support matrix for manual tests
 | Tokens |stable|-|-|Lior|
 | Translate |stable|-|-|Lior|
 | Comments     |stable | -| - |Yonatan|
+| Ga|stable|-|-|Yonatan|
 | gmap      | broken     |-|-|Lior|
 | upload | upload state     |-|-|Orit|
 |socket|stable|-|-|Orit|
