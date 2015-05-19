@@ -10,7 +10,7 @@ Until that point we'll keep a support matrix for manual tests
 | gmap      | broken     |-|-|Lior|
 | upload | stable     |stable|stable|Orit|
 |mean-admin|state|-|comes with mean|Orit|
-|socket|stable|-|-|Orit|
+|socket|stable||stable|Orit|
 |crop|-|-|-|Orit|
 |video|-|-|-|Lior|
 |intercom|-|-|-|Lior|
