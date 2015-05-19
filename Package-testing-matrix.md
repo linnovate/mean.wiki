@@ -3,12 +3,13 @@ Until that point we'll keep a support matrix for manual tests
 
 | Package        | 4.0           | 4.1  |5.0| Incharge|
 | ------------- |:-------------:| -----:|----:|-----:|
-| Tokens |stable|-|-|-|
-| Translate |stable|-|-|-|
-| Comments     |stable | -| - |-|
-| gmap      | broken     |   -|-|-|
-| upload | upload state     |    - |-|-|
-|socket|stable|-|-|6/11 by lior |
-|crop|-|-|-|-|
-|video|-|-|-|-|
+| Tokens |stable|-|-|Lior|
+| Translate |stable|-|-|Lior|
+| Comments     |stable | -| - |Yonatan|
+| gmap      | broken     |   -|-|Lior|
+| upload | upload state     |    - |-|Orit|
+|socket|stable|-|-|Orit|
+|crop|-|-|-|Orit|
+|video|-|-|-|Lior|
+|intercom|-|-|-|Lior|
 
