@@ -9,7 +9,7 @@ This index will evolve in to a registry of sites built with mean - to get you ge
 |  AtomDesign | http://www.atomdesigns.co.uk |  [Linnovate](http://www.linnovate.net) |
 |DandaLinvoa|http://www.dandalinvoa.com||
 |FillInForMe|http://www.fillinfor.me|[Tyler Lanagan](https://github.com/Squ34k3rZ)|
-|Find Playdate|http://find-playdate.com/||
+|Find Playdate|http://find-playdate.com/|[Alexander Reichert](http://alexander-reichert.net)|
 | Intelling.io |http://intelling.io|[Jen Looper](http://intelling.io)|
 | Linnovate IL | http://linnovate.co.il | [Linnovate](http://www.linnovate.net) |
 | Loowid |https://www.loowid.com|[Loowid](https://www.loowid.com)|
