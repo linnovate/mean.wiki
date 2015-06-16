@@ -16,6 +16,7 @@ git push heroku master
 * [[Installing prerequisites on ubuntu 12.04 LTS]]
 * [[Apache httpd vhost configuration]]
 * [[nginx vhost configuration]]
+* [[Ubuntu init script]]
 
 #### Hosting MEAN on a Windows Server
 * Install NPM
