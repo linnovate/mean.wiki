@@ -1,4 +1,5 @@
-```description 'node network system startup'
+```
+description 'node network system startup'
 author 'adpated from ivarprudnikov.com'
 env LOG_FILE=/var/log/nodejs-network.log
 env USER=nodejs
@@ -22,4 +23,5 @@ script
 end script
 post-start script
 echo "app $NAME post-start event" >> $LOG_FILE
-end script```
+end script
+```
