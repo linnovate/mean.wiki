@@ -1,4 +1,5 @@
 Towards the RC (Release candidate) we are planning to release the next packages...
+
 1. i18n - Internalisation 
 1. Circles - Abstract data structure and api to describe object heirarchy and is used for permissions and content permissions
 1. Permissions - Role based heirarchical permissions system
