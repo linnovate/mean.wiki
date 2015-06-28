@@ -8,8 +8,11 @@ Towards the RC (Release candidate) we are planning to release the next packages.
 In the admin package we plan to expose all settings for the packages in the modules page in the admin and to revive the ability to disable and enable core packages.
 
 Towards the RC we are planning to implement the following global dependency injection scheme:
+
 Use Inject to push your service to the core to be aggregated.
 ```inject(service);```
+
 In `/packages/custom/customPkg/mean.json` use `'dependencies'` to list other mean package dependencies:
 ```{'dependencies':{}}```
+
 If a package is an intended application entry point, it should be declared in `mean.json`.
