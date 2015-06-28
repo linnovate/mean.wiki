@@ -1,3 +1,7 @@
+Towards the RC we are planning to implement the following global dependency injection scheme:
+```.inject(service);```
+`/packages/custom/customPkg/mean.json` ```{'dependencies':{}}```
+
 Towards the RC (Release candidate) we are planning to release the next packages...
 
 1. i18n - Internalisation 
