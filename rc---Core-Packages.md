@@ -1,8 +1,10 @@
 Towards the RC we are planning to implement the following global dependency injection scheme:
+Use Inject to push your service to the core to be aggregated.
 ```.inject(service);```
-
-`/packages/custom/customPkg/mean.json`
+and in `/packages/custom/customPkg/mean.json` use `'dependencies'` to list other mean package dependencies:
 ```{'dependencies':{}}```
+If a package is an intended application entry point, it should be declared in `mean.json`.
+
 
 Towards the RC (Release candidate) we are planning to release the next packages...
 
