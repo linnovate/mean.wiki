@@ -6,5 +6,5 @@ An API mechanism could be written to easily allow the creation of node emitters 
 
 * [[rc - Core Packages - meanio separation]]
 * [[rc - Events: Publish/Subscribe()]]
-* [[rc - Dependency Injection & Services: Inject(service) & mean.json => {'dependencies':''}]]
+* [[rc - Dependency Injection & Services: Inject(service) & mean.json => {'dependencies':{}}]]
 * [[rc - Tests: Mocha  + Karma and/or Protractor]]
