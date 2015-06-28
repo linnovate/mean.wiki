@@ -16,3 +16,5 @@ In `/packages/custom/customPkg/mean.json` use `'dependencies'` to list other mea
 ```{'dependencies':{}}```
 
 If a package is an intended application entry point, it should be declared in `mean.json`.
+
+Unify all packages and move `packages/core` to `packages/linnovate`.
