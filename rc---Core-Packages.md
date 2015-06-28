@@ -10,7 +10,7 @@ In the admin package we plan to expose all settings for the packages in the modu
 Towards the RC we are planning to implement the following global dependency injection scheme:
 
 Use Inject to push your service to the core to be aggregated.
-```inject(service);```
+`inject(service);`
 
 In `/packages/custom/customPkg/mean.json` use `'dependencies'` to list other mean package dependencies:
 ```{'dependencies':{}}```
