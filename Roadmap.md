@@ -15,3 +15,7 @@ Older versions can be [found here](http://mean.io/#!/release-notes).
 
 ### 0.5.0
 * Multiple DB support
+
+### 0.6.0
+* Normalized Dependency Injection implementation model.
+* Recommended and used Official Style Guidelines.
