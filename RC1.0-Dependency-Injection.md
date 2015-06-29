@@ -1,10 +1,15 @@
-Use Inject to push your Angular Service to the core to be aggregated.
+##Event Publish and Subscribe
+An inititial publish and subscribe method for package communication has been created.
+You can see reference use of it in the articles package -
+https://github.com/linnovate/mean/blob/master/packages/core/articles/server/controllers/articles.js#L38
+
+##Service Inject
+Services that are meant to be properly aggregated and overridden later must be injected.
 ```
-inject(service);
+Mean.inject(serviceObj);
 ```
-
-In /packages/custom/customPkg/mean.json use 'dependencies' to list other mean package dependencies: {'dependencies':{}} All mean.json dependencies are packages, not applications.
-
-If a package is an intended application entry point, it should be declared in the root mean.json 'dependencies'.
-
-Unify all packages and move packages/core to packages/linnovate.
+Accessing an aggregated Service can be done through simply accessing the 
+```
+MyPkg.fn();
+MyPkg.var;
+```
