@@ -4,4 +4,10 @@ What needs to be done generically to all of the packages in `packages/core/` is 
 
 An API mechanism could be written to easily allow the creation of node emitters and listeners and aggregate them as well as angular services in the same fashion. It was recently mentioned that configurations are lacking in packages: they need to have environment support. Testing for this purpose should be examined and hopefully without much effort we cancome up with a plan to build our mean.io testing implementations to test things more like a package and application from the user perspective. Waterline or something like it needs to be plugged in instead of simply mongoose, but that's not a necessity for RC1. Overall, a package based dependency injection programming model and style guidelines are required, and I will address as much of this as possible in a code review. I'm not sure if everyone can contribute to this exactly, so we will change permissions to allow as much discussion as we can.  Please everyone provide your own suggestions, do your own code reviews and write your findings here!
 
-[[RC1.0 Core Packages]] | [[RC1.0 Dependency Injection]] | [[RC1.0 Tests]] | [[RC1.0 Errors]] | [[RC1.0 Database]] | [[RC1.0 Deployment]] | [[RC1.0 Code Reviews]]
+* [[RC1.0 Core Packages]]
+* [[RC1.0 Dependency Injection]] 
+* [[RC1.0 Tests]]
+* [[RC1.0 Errors]]
+* [[RC1.0 Database]]
+* [[RC1.0 Deployment]]
+* [[RC1.0 Code Reviews]]
