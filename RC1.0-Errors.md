@@ -1,0 +1,1 @@
+Allow people to hook their own custom package into the core's error handling.
