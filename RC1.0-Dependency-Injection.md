@@ -8,8 +8,4 @@ Services that are meant to be properly aggregated and overridden later must be i
 ```
 Mean.inject(serviceObj);
 ```
-Accessing an aggregated Service can be done through simply accessing the 
-```
-MyPkg.fn();
-MyPkg.var;
-```
+Accessing an aggregated Service can be done through simply accessing `MyPkg.fn();` or `MyPkg.var;`
