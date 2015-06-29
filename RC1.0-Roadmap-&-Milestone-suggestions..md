@@ -7,6 +7,4 @@ An API mechanism could be written to easily allow the creation of node emitters 
 * [[RC1.0 Core Packages]]
 * [[RC1.0 Dependency Injection]]
 * [[RC1.0 Tests]]
-* [[rc - Core Packages - meanio separation]]
-* [[rc - Events: Publish/Subscribe()]]
-* [[rc - Tests: Mocha  + Karma and/or Protractor]]
+* [[RC1.0 Database]]
