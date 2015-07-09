@@ -1,6 +1,6 @@
 ## Overview
 Mean is growing rapidly and more and more people are developing apps with it.
-This index will evolve in to a registry of sites built with mean - to get you get acquiainted with the types of apps created with mean and the community behind them.
+This index will evolve in to a registry of sites built with mean - to get you acquainted with the types of apps created with mean and the community behind them.
 
 ## Applications
 
