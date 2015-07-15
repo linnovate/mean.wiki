@@ -12,7 +12,7 @@ angular.module('mean.core')
         });
     }])
 ```  
-This means that the translations will not be given as a big key-value map for each langage but in separate pieces (i.e. 'parts'). These parts will be lokked for in the {part}/i18n folder, one JSON file per langage. The most simple thing is to have one part per MEAN.IO module, containing all the translations for the module. You then declare translations of a given module (e.g. 'gui') like this:
+This means that the translations will not be given as a big key-value map for each langage but in separate pieces (i.e. 'parts'). These parts will be looked for in the part-name/i18n folder, one JSON file per langage. The most simple way to implement it is to have one part per MEAN.IO module, containing all the translations of the module. Then, you declare the translations of a module (e.g. 'gui') like this:
 ```javascript 
 angular.module('mean.gui')
     .config(['$translatePartialLoaderProvider', function($translatePartialLoaderProvider){
@@ -20,7 +20,7 @@ angular.module('mean.gui')
     }]);
 ``` 
 
-The translation object of a module looks like this:
+The translation object of the module looks like this (e.g. file i18n/fr_FR.json of the module):
 ```json
 {
   "gui": {
@@ -29,8 +29,7 @@ The translation object of a module looks like this:
   }
 }
 ```
-
-You use a translation of a module in the views like this:
+You use a translation of the module in a view like this:
 ```html
 <div class="jumbotron">
     <div class="row">
@@ -38,4 +37,15 @@ You use a translation of a module in the views like this:
     </div>
     <div class="row" ng-transclude></div>
 </div>
+```
+And in the code like this:
+```javascript
+  // Modal confirmation
+  return $translate('gui.ITEM_DELETED_WARNING').then(function(translation){
+       return DialogService.confirm({
+            text: translation + this.service.objectType
+        }).then(function () {
+            this.remove(item);
+        }.bind(this));
+    }.bind(this));
 ```
