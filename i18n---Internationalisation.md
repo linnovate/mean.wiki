@@ -1,0 +1,1 @@
+By using AngularJS the most appropriate option seems to be https://angular-translate.github.io/.  
