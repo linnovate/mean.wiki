@@ -24,7 +24,7 @@ The translation object of the module looks like this (e.g. file i18n/fr_FR.json 
 ```json
 {
   "gui": {
-	"ABOUT_APP": "A propose de l'application",
+	"ABOUT_APP": "A propos de l'application",
 	...
   }
 }
