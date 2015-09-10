@@ -1,7 +1,7 @@
 * Getting Started Guides
   * [[Installation|Installation]]
   * [[Basic CLI Usage|CLI]]
-  * [[Basic Package Creation|Basic_Package_Creation]]
+  * [[Packages Overview|Packages_Overview]]
   * [[File Structure|File-Structure]]
   * [[Customize your project|Customize_Your_Project]]
   * [[Adding External Dependencies|Adding_External_Dependencies]]
