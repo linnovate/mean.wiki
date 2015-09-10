@@ -2,6 +2,7 @@
   * [[Installation|Installation]]
   * [[Basic CLI Usage|Basic_CLI_Usage]]
   * [[Basic Package Creation|Basic_Package_Creation]]
+  * [[File Structure|File-Structure]]
   * [[Customize your project|Customize_Your_Project]]
   * [[Adding External Dependencies|Adding_External_Dependencies]]
 * Deployment
