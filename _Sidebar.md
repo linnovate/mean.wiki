@@ -20,4 +20,4 @@
   * [[Database|Database-core-module]]
   * [[Menus|Menus]]
   * [[Circles (roles/permissions)|Circles]]
-  * [[Authentication/Authorization|Auth]]
+  * [[User Auth|Auth]]
