@@ -1,5 +1,5 @@
 * [Overview](Overview)
-* [Getting Started](Getting-Started)
+* [Getting Started](Installation)
 * [File Structure](File-Structure)
 * [Packages](Packages)
 * [Core](Core)
