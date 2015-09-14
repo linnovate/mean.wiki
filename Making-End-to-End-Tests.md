@@ -12,7 +12,7 @@ Using [Protractor](https://angular.github.io/protractor/#/) it is possible to do
   * Others, though Chrome and FireFox are used by default
 
 ## Writing Tests
-E2E tests are written the same as other tests. The default setup is using jasmine so you'll have the familiar describe and it BDD style tests.
+E2E tests are written the same as other tests. The default setup is using jasmine so you'll have the familiar describe() and it() BDD style tests.
 
 Here's a sample test that checks to ensure the title includes "MEAN":
 ```js
