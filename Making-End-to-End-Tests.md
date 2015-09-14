@@ -12,3 +12,17 @@ Using [Protractor](https://angular.github.io/protractor/#/) it is possible to do
   * Others, though Chrome and FireFox are used by default
 
 ## Writing Tests
+E2E tests are written the same as other tests. The default setup is using jasmine so you'll have the familiar describe and it BDD style tests.
+
+Here's a sample test that checks to ensure the title includes "MEAN":
+```js
+describe('Smoke test home page', function(){
+  it('title should contain MEAN', function(){
+    browser.get('/');
+    expect(browser.getTitle()).toMatch(/.*MEAN.*/);
+  });
+});
+```
+The core coding difference between these tests and unit tests is Protractor's inclusion of the **browser** object. It allows direct interaction with the web browser that's being tested.
+
+[Browser API](https://angular.github.io/protractor/#/api?view=Protractor)
