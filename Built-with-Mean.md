@@ -11,6 +11,7 @@ This index will evolve in to a registry of sites built with mean - to get you ac
 |FillInForMe|http://www.fillinfor.me|[Tyler Lanagan](https://github.com/Squ34k3rZ)|
 |Find Playdate|http://find-playdate.com/|[Alexander Reichert](http://alexander-reichert.net)|
 | Intelling.io |http://intelling.io|[Jen Looper](http://intelling.io)|
+| Gamedev | http://gamedev.autodesk.com|[Autodesk](www.autodesk.com)|
 | Linnovate IL | http://linnovate.co.il | [Linnovate](http://www.linnovate.net) |
 | Loowid |https://www.loowid.com|[Loowid](https://www.loowid.com)|
 | Makeapoint | http://makeapoint.org |[Linnovate](http://www.linnovate.net)   |
@@ -20,4 +21,5 @@ This index will evolve in to a registry of sites built with mean - to get you ac
 | KnowRick | https://knowrick.com/  |  [Code With Intent](http://codewithintent.com/) |
 | PlugMob | https://plugmob.com/  |  [AppMagma](http://appmagma.com/) |
 | OpenGraph.io | http://opengraph.io/  |  [AppMagma](http://appmagma.com/) |
+| Stance | http://stance.com|[stance\(http://www.stance.com)|
 | Xtras | [xtras@playstore](https://play.google.com/store/apps/details?id=com.ionicframework.xtras758914)||
