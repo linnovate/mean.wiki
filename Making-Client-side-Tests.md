@@ -13,13 +13,14 @@ beforeEach(module('mean.module', function($controllerProvider){
     }
 }));
 ```
+---
+## Tests
+### Services
 
-## Services
+### Controllers
 
-## Controllers
-
-## Directives
-### Templates
+### Directives
+#### Templates
 If your directive uses a templateUrl it is necessary to setup the tests to be able to find the template. Because http(s) connection are mocked in client side tests, when Angular attempts to get your template from the server it will not be able to.
 
 The tests are setup by default to find any html files inside the packages public folders (`package/**/public/**/*.html`) and make them available as Angular modules.
