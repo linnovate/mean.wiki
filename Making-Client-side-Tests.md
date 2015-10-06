@@ -1,6 +1,11 @@
 # Client Side Tests
 Unit testing AngularJS client side code ensure that the individual parts that make up the UI of the application are working as expected.
 
+## Mocking
+When testing different AngularJS components, it may be necessary to mock controllers, services, etc. You can use, [$controllerProvider](https://docs.angularjs.org/api/ng/provider/$controllerProvider) to attach mock controllers and [$provide](https://docs.angularjs.org/api/auto/service/$provide) to attach mock service, factories, and other providers.
+
+[StackOverflow Example](http://stackoverflow.com/a/23031002/962289)
+
 ## Services
 
 ## Controllers
