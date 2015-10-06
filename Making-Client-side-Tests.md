@@ -6,6 +6,14 @@ When testing different AngularJS components, it may be necessary to mock control
 
 [StackOverflow Example](http://stackoverflow.com/a/23031002/962289)
 
+`
+beforeEach(module('mean.module', function($controllerProvider){
+    $controllerProvider.register('myController', function($scope){
+        //Mock controller
+    }
+}));
+`
+
 ## Services
 
 ## Controllers
