@@ -5,4 +5,6 @@ To test routes and controllers together it's necessary to issue requests and rea
 Currently using [SuperTest](https://github.com/visionmedia/supertest), some examples will follow soon.
 
 ## Mocking Modules
-Currently using [Proxyquire](https://github.com/thlorenz/proxyquire)
+Using [Proxyquire](https://github.com/thlorenz/proxyquire) allows you to mock just part of a module. Anything unmocked will behave as normal.  However, it only works if you're directly **require** the file you want to mock for.
+
+With a request through SuperTest, have not been able to get Proxyquire to work as expected.
