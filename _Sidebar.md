@@ -22,3 +22,5 @@
   * [[Menus|Menus]]
   * [[Circles (roles/permissions)|Circles]]
   * [[User Auth|Auth]]
+* Contributing
+  * [[Style Guide|Style-Guide]]
