@@ -75,3 +75,9 @@ https://github.com/linnovate/mean/issues/987
 
 ### 10. "Grunt /Gulp is falling because of js errors and css errors which I cant (or don't care to) fix"
 Run them with ``` gulp -f or grunt -f``` to disregard the jshint errors or read about how to configure jshint to ignore them permanently here - http://jshint.com/docs/
+
+
+
+### 11. "“The build tools for v120 (Platform Toolset = 'v120') cannot be found”
+Install using the msvs version param - **npm install --msvs_version=2015**
+See stackoverflow for reference - http://stackoverflow.com/questions/32556295/npm-install-error-the-build-tools-for-v120-platform-toolset-v120-cannot
