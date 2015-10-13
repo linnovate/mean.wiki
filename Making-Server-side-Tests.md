@@ -7,4 +7,4 @@ Currently using [SuperTest](https://github.com/visionmedia/supertest), some exam
 ## Mocking Modules
 Using [Proxyquire](https://github.com/thlorenz/proxyquire) allows you to mock just part of a module. Anything unmocked will behave as normal.  However, it only works if you're directly **require** the file you want to mock for.
 
-With a request through SuperTest, have not been able to get Proxyquire to work as expected.
+Testing with a request through SuperTest, it may not be possible to mock because it's communicating with a different instance of the code.
