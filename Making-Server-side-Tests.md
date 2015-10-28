@@ -25,7 +25,14 @@ But be careful, if you've made changes to the schema (specifically to indexes), 
 ```js
 describe('tests', function(){
     before(function(done){
-        mongoose.connection.collections['collection'].drop(done);
+        mongoose.connection.collections['collection']
+            .drop(function (err) {
+                //'ns not found' means the collection wasn't there to drop, same result
+                if (err && err.message !== 'ns not found') {
+                    done(err);
+                }
+                done();
+            });
     });
 
     beforeEach(function(){
