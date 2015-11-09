@@ -51,3 +51,5 @@ describe('tests', function(){
     });
 });
 ```
+
+If you're receiving an error _"Cannot read property 'drop' of undefined"_ it likely means that you have not connected Mongoose to a database yet. The current **gulp** implementation will start the server and connect mongoose, but if you run your tests separately it may not.
