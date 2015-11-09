@@ -36,7 +36,7 @@ But be careful, if you've made changes to the schema (specifically to indexes), 
 ```js
 describe('tests', function(){
     before(function(done){
-        mongoose.connection.collections['collection']
+        Model.collection
             .drop(function (err) {
                 //'ns not found' means the collection wasn't there to drop, same result
                 if (err && err.message !== 'ns not found') {
@@ -51,5 +51,3 @@ describe('tests', function(){
     });
 });
 ```
-
-If you're receiving an error _"Cannot read property 'drop' of undefined"_ it likely means that you have not connected Mongoose to a database yet. The current **gulp** implementation will start the server and connect mongoose, but if you run your tests separately it may not.
