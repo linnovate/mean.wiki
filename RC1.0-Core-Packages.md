@@ -25,4 +25,4 @@ There needs to be some more definite separation of`meanio` from `packages/core/*
 
 ## Unified dependencies management
 
-**In progress**
+There are two ways to manage dependencies [[Aggregation-core-module#specifying-files-to-be-aggregated]]
