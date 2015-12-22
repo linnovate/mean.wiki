@@ -85,3 +85,50 @@ MyModule.register(function (app, auth, database, system) {
 
 The required service for dependencies injection is detailed here : [[AssetsManager]].
 
+Once you have all of this you can easily create a gulp task to generate all your minified dependencies:
+```javascript
+function createLinkElement(css) {
+    return '\t<link rel="stylesheet" href="' + css + '">\n';
+}
+
+function createScriptElement(js) {
+    return '\t<script type="text/javascript" src="' + js + '"></script>\n';
+}
+
+function parseCustomPackages(callback) {
+  var files = fs.readdirSync('packages/custom');
+
+  for (var i = 0; i < files.length; i++) {
+    callback(files[i]);
+  }
+};
+
+parseCustomPackages(function(packageName){
+        var pkg = require('../packages/custom/' + packageName + '/assets.json');
+
+        if (_.values(pkg[packageName].css)[0].length > 0) {
+            if (process.env.NODE_ENV === 'production') {
+                css += createLinkElement(_.keys(pkg[packageName].css)[0]);
+            } else {
+                var cssCustomFiles = _.values(pkg[packageName].css)[0];
+                for (var l = 0; l < cssCustomFiles.length; l += 1) {
+                    // Take care to update path to public files if required
+                    css += createLinkElement(updatePath(cssCustomFiles[l]));
+                }
+            }
+        }
+
+        if(_.values(pkg[packageName].js)[0].length > 0){
+            if (process.env.NODE_ENV === 'production') {
+                js += createScriptElement(_.keys(pkg[packageName].js)[0]);
+            } else {
+                var jsCustomFiles = _.values(pkg[packageName].js)[0];
+                for (var m = 0; m < jsCustomFiles.length; m += 1) {
+                    js += createScriptElement(updatePath(jsCustomFiles[m]));
+                }
+            }
+        }
+});
+```
+
+Using a plugin like *gulp-inject* it is then possible to inject the dependencies in an **index.html** file to build a phonegap-ready application.
