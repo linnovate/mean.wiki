@@ -25,7 +25,7 @@ There needs to be some more definite separation of`meanio` from `packages/core/*
 
 ## Unified dependency management
 
-There are two diffrent ways to manage dependencies right now : [[Aggregation-core-module#specifying-files-to-be-aggregated]]. The global approach is fine for core dependencies required by all modules. The second one is fine for independent modules but has two drawbacks:
+There are two different ways to manage dependencies right now : [[Aggregation-core-module#specifying-files-to-be-aggregated]]. The global approach is fine for core dependencies required by all modules. The second one is fine for independent modules but has two drawbacks:
 
 1. As the dependencies are embedded into each module you might have the same dependency used twice (if used by two modules of your application), potentially leading to conflicts.
 1. The dependency list is not available outside the server code so you cannot for instance create gulp task to create a minified file of all dependencies of your module such as it is possible in the global approach. This makes MEAN.io not really friendly for approaches decoupling client/server code such as cordova.
