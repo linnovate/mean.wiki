@@ -1,4 +1,4 @@
-This small module in core is responsible to inject all required dependencies for a module:
+This small service in core is responsible to inject all required dependencies for a module:
 ```javascript
 'use strict';
 
