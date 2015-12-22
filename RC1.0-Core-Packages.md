@@ -42,7 +42,7 @@ The first issue can be resolved by keeping installing everything in the global *
 }
 ```
 
-For the last issue we should have a 'service' that seamlessly manages the dependency injection as usual but based on a **assets.json** file for each module, for instance this file for a module name *mymodule* should be like this:
+For the last issue we should have a 'service' that seamlessly manages the dependency injection as usual but based on a **assets.json** file for each module, for instance this file for a module named *mymodule* should be like this:
 ```javascript
 {
   "mymodule": {
