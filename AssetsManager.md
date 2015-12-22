@@ -1,4 +1,4 @@
-This small service in core is responsible to inject all required dependencies for a module:
+This small service in core is responsible to inject all required dependencies for a module, you will notice a 'hard-coded' use case when installing dependencies in **bower_components** in order to avoid too much long pathes :
 ```javascript
 'use strict';
 
