@@ -128,7 +128,10 @@ parseCustomPackages(function(packageName){
                 }
             }
         }
+
+    // Do whatever you want with CSS/JS file tags
+    ...
 });
 ```
 
-Using a plugin like *gulp-inject* it is then possible to inject the dependencies in an **index.html** file to build a phonegap-ready application.
+Using a plugin like [gulp-inject](https://www.npmjs.com/package/gulp-inject) it is then possible to inject the dependencies in an **index.html** file to build a phonegap-ready application.
