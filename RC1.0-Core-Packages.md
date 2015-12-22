@@ -8,7 +8,7 @@ Towards the RC (Release candidate) we are planning to release the next packages.
 In the admin package we plan to expose all settings for the packages in the modules page in the admin and to revive the ability to disable and enable core packages.
 A more robust Error implementation in package form.
 
-## Global dependency injection scheme:
+## Global dependency injection scheme
 
 Use Inject to push your service to the core to be aggregated.
 `inject(service);`
@@ -23,6 +23,6 @@ Unify all packages and move `packages/core` to `packages/linnovate`.
 There needs to be some more definite separation of`meanio` from `packages/core/**` or `packages/linnovate/**`.
 `meanio` should be the application in its entirety. packages are just a method of configuration and injecting code. 
 
-## Unified dependencies management:
+## Unified dependencies management
 
 **In progress**
