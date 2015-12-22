@@ -22,3 +22,7 @@ If a package is an intended application entry point, it should be declared in th
 Unify all packages and move `packages/core` to `packages/linnovate`.
 There needs to be some more definite separation of`meanio` from `packages/core/**` or `packages/linnovate/**`.
 `meanio` should be the application in its entirety. packages are just a method of configuration and injecting code. 
+
+## Unified dependencies management:
+
+**In progress**
