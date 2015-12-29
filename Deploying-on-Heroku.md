@@ -15,9 +15,10 @@ $ git commit -m "initial version"
 $ heroku apps:create
 $ heroku config:add NODE_ENV=production
 $ heroku config:add DB_PORT_27017_TCP_ADDR=user:pass@dbhost.example:31426
+```
+
+Then push your mean app to Heroku.
+```
 $ git push heroku master
 $ heroku config:set NODE_ENV=production
 ```
-
-
-Then push your mean app to Heroku.
