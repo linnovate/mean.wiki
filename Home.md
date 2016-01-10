@@ -14,6 +14,6 @@
 * [Support](Support)
 
 ## Contribution
-* [Mean 1.0](mean-1.0)
+* [Mean 1.0](mean one)
 * [Meetings](Meetings)
 
