@@ -4,8 +4,8 @@ The mean-one project is an effort to map out several gaps in what we see as the 
 ### Simplify, Decouple, Webpack
 
 1. [Mean Registry](mean-one-registry)
-1. Mean CLI
-1. linnovate/meanio
-1. linnovate/mean
-1. Packages
-1. General
+1. [Mean CLI](mean-one-cli)
+1. [meanio](mean-one-meanio)
+1. [mean](mean-one-mean)
+1. [Packages](mean-one-packages)
+1. [General](mean-one-general)
