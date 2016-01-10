@@ -7,4 +7,7 @@
 * [CLI](CLI)
 * [Network](Network)
 * [Support](Support)
+***
+* [Mean 1.0](mean-1.0)
 * [Meetings](Meetings)
+
