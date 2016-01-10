@@ -4,9 +4,9 @@ Milestone: [mean-one-cli](https://github.com/linnovate/mean/milestones/mean-one-
 1. Remove `mean deploy` and `mean logs`
 1. `mean init` should gain interactive options for adding a starter bundle which includes
     ```
-system
-users
-circles
-custom/<user input package name>
+    system
+    users
+    circles
+    custom/<user input package name>
     ```
 4. `mean package` should gain a --no-examples flag or similar options
