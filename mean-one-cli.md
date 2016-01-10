@@ -1,6 +1,6 @@
 Milestone: [mean-one-cli](https://github.com/linnovate/mean/milestones/mean-one-cli)
 
-1. If the registry is off-line it shouldn’t affect a base install (any starter packages should be referenced by github repo, but should exist in the registry as well)
+1. If the registry is off-line it shouldn’t affect a base install (any starter packages should be referenced by github repo, but should exist in the registry as well) - [1445 - Linnovate](https://github.com/linnovate/mean/issues/1445)
 1. Remove `mean deploy` and `mean logs`
 1. `mean init` should gain interactive options for adding a starter bundle which includes
     ```
