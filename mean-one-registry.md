@@ -1,4 +1,4 @@
-Milestone: 
+Milestone: [mean-one-registry](https://github.com/linnovate/mean/milestones/mean-one-registry)
 
 1. Investigate using npm as the registry
 1. meanio core code able to use an npm package as a mean module
