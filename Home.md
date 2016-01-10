@@ -1,4 +1,4 @@
-## Welcome Aboard
+## Getting started
 * [Overview](Overview)
 * [Getting Started](Installation)
 * [CLI](CLI)
