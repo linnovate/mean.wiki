@@ -14,6 +14,6 @@
 * [Support](Support)
 
 ## Contribution
-* [Mean 1.0](mean one)
+* [Mean One](mean one) - The mean-1.0 gap analysis project
 * [Meetings](Meetings)
 
