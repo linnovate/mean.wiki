@@ -9,4 +9,4 @@ users
 circles
 custom/<user input package name>
 ```
-1. `mean package` should gain a --no-examples flag or similar options
+4. `mean package` should gain a --no-examples flag or similar options
