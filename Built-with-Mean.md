@@ -10,6 +10,7 @@ This index will evolve in to a registry of sites built with mean - to get you ac
 |DandaLinvoa|http://www.dandalinvoa.com||
 |FillInForMe|http://www.fillinfor.me|[Tyler Lanagan](https://github.com/Squ34k3rZ)|
 |Find Playdate|http://find-playdate.com/|[Alexander Reichert](http://alexander-reichert.net)|
+|flikster.com|http://flikster.com|[kjvenky](https://github.com/kjvenky)
 | Intelling.io |http://intelling.io|[Jen Looper](http://intelling.io)|
 | Gamedev | http://gamedev.autodesk.com|[Autodesk](www.autodesk.com)|
 | Linnovate IL | http://linnovate.co.il | [Linnovate](http://www.linnovate.net) |
