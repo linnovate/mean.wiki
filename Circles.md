@@ -74,3 +74,4 @@ This is what the Fire West circle permissions look like after being attached to 
     }
 
 
+For some code examples that work with mean >0.6.x, see https://github.com/linnovate/mean/wiki/Circles-Examples
