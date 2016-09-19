@@ -1,6 +1,6 @@
 **Circles -- Who do I belong to?**
 
-The latest version of MEAN.io brings about a new form of access and data control -- circles. One part access control and one part role definition, circles allow the MEANster to determine what each component (Any MongoDB entity) shows to another component.
+One part access control and one part role definition, circles allow the MEANster to determine what each component (Any MongoDB entity) shows to another component.
 
 Instead of defining what an element has access to, in circles, an element declares who it wants to share its information with.
 
@@ -74,4 +74,3 @@ This is what the Fire West circle permissions look like after being attached to 
     }
 
 
-This is just a brief example, more documentation to follow!
