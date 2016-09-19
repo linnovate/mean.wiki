@@ -20,7 +20,8 @@
   * [[Packages|Packages]]
   * [[Database|Database-core-module]]
   * [[Menus|Menus]]
-  * [[Circles (roles/permissions)|Circles]]
+  * [[Circles (roles/permissions)|Circles]] High Level Overview
+  * [[Circles code examples|Circles Examples]]
   * [[User Auth|Auth]]
 * Contributing
   * [[Style Guide|Style-Guide]]
