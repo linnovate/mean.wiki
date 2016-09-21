@@ -22,6 +22,6 @@
   * [[Menus|Menus]]
   * [[Circles (roles/permissions)|Circles]] High Level Overview
   * [[Circles code examples|Circles Examples]]
-  * [[User Auth|Auth]]
+  * [[User Auth withJWT|Auth-With-JSON-Web-Tokens-(JWT)]]
 * Contributing
   * [[Style Guide|Style-Guide]]
