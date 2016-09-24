@@ -19,7 +19,7 @@ module.exports = function(package, app, circles, database) {
 				if(!req.user || req.acl.user.allowed.indexOf('admin') === -1) {
 					query = req.acl.query('Package'); // non admins only see items from their circles
 				} else {
-					query = Package; // admins see all challenges
+					query = Package; // admins see all
 				}
 
 				query.find().sort('-created')
