@@ -1,3 +1,5 @@
+# REMOVED as of Mean 0.6 (Meanio 0.9)
+
 This core module aggregates all the specified JavaScript and CSS resources and produces three files:
 * `aggregated.css` for the header of the page
 * `aggregated.js` for the header of the page
