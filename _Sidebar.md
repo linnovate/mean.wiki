@@ -16,7 +16,7 @@
   * [[Making Server-side Tests|Making-Server-side-Tests]]
   * [[Making End-to-End Tests|Making-End-to-End-Tests]]
 * System Deep Dives
-  * [[Aggregation|Aggregation-core-module]]
+  * ~~[[Aggregation|Aggregation-core-module]]~~
   * [[Packages|Packages]]
   * [[Database|Database-core-module]]
   * [[Menus|Menus]]
