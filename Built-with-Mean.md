@@ -23,4 +23,5 @@ This index will evolve in to a registry of sites built with mean - to get you ac
 | PlugMob | https://plugmob.com/  |  [AppMagma](http://appmagma.com/) |
 | OpenGraph.io | http://opengraph.io/  |  [AppMagma](http://appmagma.com/) |
 | Stance | http://stance.com|[stance](http://www.stance.com)|
+| Tin Redrum | http://www.tinredrum.com | [Michel Peneau](http://dev.michelpeneau.com) |
 | Xtras | [xtras@playstore](https://play.google.com/store/apps/details?id=com.ionicframework.xtras758914)||
