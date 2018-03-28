@@ -9,7 +9,7 @@ MEAN is an acronym for MongoDB, Express, AngularJS, and NodeJS. We need to insta
 
 <ul>
 <li><strong>MongoDB</strong> <a href="http://www.mongodb.org/downloads">Download</a> and Install mongodb - <a href="http://docs.mongodb.org/manual">Checkout their manual</a> if you're just starting</li>
-<li><strong>Node.js</strong> - <a href="http://nodejs.org/download/">Download</a> and Install Node.js, codeschool has free angular tutorials <a href="https://www.codeschool.com/courses/real-time-web-with-node-js">node</a> and < a href="https://www.codeschool.com/courses/shaping-up-with-angular-js">angular</a> </li>
+<li><strong>Node.js</strong> - <a href="http://nodejs.org/download/">Download</a> and Install Node.js, codeschool has free angular tutorials <a href="https://www.codeschool.com/courses/real-time-web-with-node-js">node</a> and <a href="https://www.codeschool.com/courses/shaping-up-with-angular-js">angular</a> </li>
 <li><strong>git</strong> - Get git using a package manager or <a href="http://git-scm.com/downloads">download</a> it here. </li>
 </ul>
 
