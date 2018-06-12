@@ -1,4 +1,4 @@
-Packages are one of the most important thigs to understand while developing to mean.io
+Packages are one of the most important things to understand while developing to mean.io
 All changes to a sites look, behaviour and contents is done by installing contributed packages or creating custom packages that deliver the needed functionality 
 
 1. [Contrib packages](Contrib-packages)
