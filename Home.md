@@ -4,6 +4,8 @@
 * [Overview](Overview)
 * [Getting Started](Installation)
 * [CLI](CLI)
+* [Online courses](https://skillcombo.com/)
+
 
 ## Diving In
 * [File Structure](File-Structure)
